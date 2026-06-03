@@ -1,0 +1,8 @@
+# Stub for RGB LED (common cathode). Ports match ZapBracelet.zen usage.
+Package = enum("LED_RGB_0606", "LED_RGB_0808")
+package = config(Package, default=Package("LED_RGB_0606"))
+
+ANODE_R = io(Net)
+ANODE_G = io(Net)
+ANODE_B = io(Net)
+CATHODE = io(Net)

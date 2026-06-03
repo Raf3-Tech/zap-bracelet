@@ -1,0 +1,16 @@
+# ST ST25R3911B NFC frontend. SPI interface + differential antenna outputs.
+Package = enum("QFN-32")
+package = config(Package, default=Package("QFN-32"))
+
+VDD  = io(Net)
+GND  = io(Net)
+SCK  = io(Net)
+MOSI = io(Net)
+MISO = io(Net)
+NSS  = io(Net)   # chip select, active low
+IRQ  = io(Net)   # interrupt, active low
+NRST = io(Net)   # reset, active low
+TXA  = io(Net)   # antenna TX+
+TXB  = io(Net)   # antenna TX-
+RXA  = io(Net)   # antenna RX+
+RXB  = io(Net)   # antenna RX-

@@ -1,0 +1,9 @@
+# Diodes Inc. AP2112K-3.3 LDO, 3.3V 600mA. SOT-25.
+# Converts VBAT (3.7-4.2V) to VCC_3V3. EN tied to VIN for always-on.
+Package = enum("SOT-25")
+package = config(Package, default=Package("SOT-25"))
+
+VIN  = io(Net)   # input: VBAT
+VOUT = io(Net)   # output: 3.3V
+EN   = io(Net)   # enable, active high — tie to VIN
+GND  = io(Net)

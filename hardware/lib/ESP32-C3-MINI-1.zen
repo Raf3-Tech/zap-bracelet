@@ -1,0 +1,11 @@
+# Stub for ESP32-C3-MINI-1. Exposes only the GPIO pins used in ZapBracelet.zen.
+VCC   = io(Net)
+GND   = io(Net)
+GPIO2 = io(Net)
+GPIO3 = io(Net)
+GPIO4 = io(Net)
+GPIO5 = io(Net)
+GPIO6 = io(Net)
+GPIO7 = io(Net)
+GPIO8 = io(Net)
+GPIO9 = io(Net)

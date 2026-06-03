@@ -1,0 +1,839 @@
+(kicad_pcb
+  (version 20221018)
+  (generator pcbnew)
+  (general
+    (thickness 1.6)
+    (legacy_teardrops no)
+  )
+  (paper "A4")
+  (layers
+    (0 "F.Cu" signal)
+    (1 "In1.Cu" power "GND_PLANE")
+    (2 "In2.Cu" power "VCC_PLANE")
+    (31 "B.Cu" signal)
+    (32 "B.Adhes" user "B.Adhesive")
+    (33 "F.Adhes" user "F.Adhesive")
+    (34 "B.Paste" user)
+    (35 "F.Paste" user)
+    (36 "B.SilkS" user "B.Silkscreen")
+    (37 "F.SilkS" user "F.Silkscreen")
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (40 "Dwgs.User" user "User.Drawings")
+    (41 "Cmts.User" user "User.Comments")
+    (42 "Eco1.User" user "User.Eco1")
+    (43 "Eco2.User" user "User.Eco2")
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (46 "B.CrtYd" user "B.Courtyard")
+    (47 "F.CrtYd" user "F.Courtyard")
+    (48 "B.Fab" user "B.Fabrication")
+    (49 "F.Fab" user "F.Fabrication")
+  )
+  (setup
+    (pad_to_mask_clearance 0.05)
+    (solder_mask_min_width 0)
+    (pcbplotparams
+      (layerselection 0x00010fc_ffffffff)
+      (outputdirectory "")
+      (usegerberextensions false)
+      (usegerberattributes true)
+      (usegerberadvancedattributes true)
+      (creategerberjobfile true)
+      (dashed_line_dash_ratio 12.0)
+      (dashed_line_gap_ratio 3.0)
+      (svgprecision 4)
+      (plotframeref false)
+      (viasonmask false)
+      (mode 1)
+      (useauxorigin false)
+      (hpglpennumber 1)
+      (hpglpenspeed 20)
+      (hpglpendiameter 15.0)
+      (dxfpolygonmode true)
+      (dxfimperialunits true)
+      (dxfusepcbnewfont true)
+      (psnegative false)
+      (psa4output false)
+      (plotreference true)
+      (plotvalue false)
+      (plotfptext true)
+      (plotinvisibletext false)
+      (sketchpadsonfab false)
+      (subtractmaskfromsilk false)
+      (outputformat 1)
+      (mirror false)
+      (drillshape 0)
+      (scaleselection 1)
+      (outputdirectory "gerbers/")
+    )
+  )
+
+  ;;; ── NETS ─────────────────────────────────────────────────────────────────
+  (net 0 "")
+  (net 1 "GND")
+  (net 2 "VCC_3V3")
+  (net 3 "VBAT")
+  (net 4 "VBUS")
+  (net 5 "SPI_SCK")
+  (net 6 "SPI_MOSI")
+  (net 7 "SPI_MISO")
+  (net 8 "SPI_NSS")
+  (net 9 "NFC_IRQ")
+  (net 10 "NFC_NRST")
+  (net 11 "NFC_TXA")
+  (net 12 "NFC_TXB")
+  (net 13 "NFC_RXA")
+  (net 14 "NFC_RXB")
+  (net 15 "I2C_SDA")
+  (net 16 "I2C_SCL")
+  (net 17 "HAPTIC")
+  (net 18 "HAPTIC_DRV")
+  (net 19 "LED_R")
+  (net 20 "LED_G")
+  (net 21 "LED_B")
+  (net 22 "LED_R_ANODE")
+  (net 23 "LED_G_ANODE")
+  (net 24 "LED_B_ANODE")
+  (net 25 "PROG")
+  (net 26 "CHG_STAT")
+  (net 27 "LDO_EN")
+  (net 28 "NFC_TXA_OUT")
+  (net 29 "NFC_ANT1")
+  (net 30 "NFC_ANT2")
+
+  ;;; ── MECHANICAL HOUSING OUTLINE ───────────────────────────────────────────
+  ;;; Board: 30x12mm, corners r=1.5mm, origin at PCB centre.
+  ;;; NOTE: pin-to-net assignments on the QFN32 ICs (U1, U2) are best-effort
+  ;;; and MUST be verified against Espressif ESP32-C3 and NXP ST25R3911B
+  ;;; datasheets before manufacturing.  Import the KiCad schematic netlist
+  ;;; (Tools → Update PCB from Schematic) to re-assign any incorrect pins.
+  (footprint "ZAP_NFC_Link_Housing" (layer "F.Cu")
+    (at 0 0)
+    (descr "ZAP Bracelet NFC module mechanical outline. PCB: 30x12mm.")
+    (tags "ZAP bracelet NFC wearable ESP32-C3 mechanical-outline")
+    (attr board_only exclude_from_pos_files exclude_from_bom)
+
+    ;;; Board outline Edge.Cuts — 30x12mm, r=1.5mm corners
+    (fp_line (start -13.5 -6.0) (end 13.5 -6.0)   (layer "Edge.Cuts") (width 0.05))
+    (fp_line (start -13.5  6.0) (end 13.5  6.0)   (layer "Edge.Cuts") (width 0.05))
+    (fp_line (start -15.0 -4.5) (end -15.0  4.5)  (layer "Edge.Cuts") (width 0.05))
+    (fp_line (start  15.0 -4.5) (end  15.0  4.5)  (layer "Edge.Cuts") (width 0.05))
+    (fp_arc  (start -13.5 -4.5) (mid -14.439 -5.439) (end -15.0 -4.5) (layer "Edge.Cuts") (width 0.05))
+    (fp_arc  (start  13.5 -4.5) (mid  14.439 -5.439) (end  15.0 -4.5) (layer "Edge.Cuts") (width 0.05))
+    (fp_arc  (start -13.5  4.5) (mid -14.439  5.439) (end -15.0  4.5) (layer "Edge.Cuts") (width 0.05))
+    (fp_arc  (start  13.5  4.5) (mid  14.439  5.439) (end  15.0  4.5) (layer "Edge.Cuts") (width 0.05))
+
+    ;;; Courtyard — 0.25mm outside Edge.Cuts
+    (fp_line (start -13.5 -6.25) (end 13.5 -6.25)  (layer "F.Courtyard") (width 0.05))
+    (fp_line (start -13.5  6.25) (end 13.5  6.25)  (layer "F.Courtyard") (width 0.05))
+    (fp_line (start -15.25 -4.5) (end -15.25  4.5) (layer "F.Courtyard") (width 0.05))
+    (fp_line (start  15.25 -4.5) (end  15.25  4.5) (layer "F.Courtyard") (width 0.05))
+    (fp_arc  (start -13.5 -4.5) (mid -14.689 -5.689) (end -15.25 -4.5) (layer "F.Courtyard") (width 0.05))
+    (fp_arc  (start  13.5 -4.5) (mid  14.689 -5.689) (end  15.25 -4.5) (layer "F.Courtyard") (width 0.05))
+    (fp_arc  (start -13.5  4.5) (mid -14.689  5.689) (end -15.25  4.5) (layer "F.Courtyard") (width 0.05))
+    (fp_arc  (start  13.5  4.5) (mid  14.689  5.689) (end  15.25  4.5) (layer "F.Courtyard") (width 0.05))
+
+    ;;; NFC antenna loop reference on B.Fab (single-turn, 28x10mm, inset 1mm)
+    (fp_line (start -13.0 -4.0) (end 13.0 -4.0)   (layer "B.Fab") (width 0.5))
+    (fp_line (start -13.0  4.0) (end 13.0  4.0)   (layer "B.Fab") (width 0.5))
+    (fp_line (start -14.0 -3.0) (end -14.0  3.0)  (layer "B.Fab") (width 0.5))
+    (fp_line (start  14.0 -3.0) (end  14.0  3.0)  (layer "B.Fab") (width 0.5))
+    (fp_arc  (start -13.0 -3.0) (mid -13.707 -3.707) (end -14.0 -3.0) (layer "B.Fab") (width 0.5))
+    (fp_arc  (start  13.0 -3.0) (mid  13.707 -3.707) (end  14.0 -3.0) (layer "B.Fab") (width 0.5))
+    (fp_arc  (start -13.0  3.0) (mid -13.707  3.707) (end -14.0  3.0) (layer "B.Fab") (width 0.5))
+    (fp_arc  (start  13.0  3.0) (mid  13.707  3.707) (end  14.0  3.0) (layer "B.Fab") (width 0.5))
+    (fp_text user "NFC ANTENNA LOOP  B.Cu 0.5mm trace" (at 0.0 -2.0) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+
+    ;;; Silkscreen
+    (fp_poly (pts (xy -14.5 -5.5) (xy -13.5 -5.5) (xy -14.5 -4.5))
+      (layer "F.SilkS") (width 0.1) (fill solid))
+    (fp_text user "ZAP" (at 0.0 -4.5) (layer "F.SilkS")
+      (effects (font (size 0.8 0.8) (thickness 0.12) (bold yes))))
+    (fp_text user "ZAP-NFC-PCB-v2.0" (at 0.0 4.5) (layer "B.SilkS")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    ;;; Pogo-pin charge pads on B.Cu (SMD, 1.5mm dia, 2.5mm pitch)
+    (pad "P1" smd circle (at -3.75 5.0) (size 1.5 1.5)
+      (layers "B.Cu" "B.Mask") (net 1 "GND"))
+    (pad "P2" smd circle (at -1.25 5.0) (size 1.5 1.5)
+      (layers "B.Cu" "B.Mask") (net 3 "VBAT"))
+    (pad "P3" smd circle (at  1.25 5.0) (size 1.5 1.5)
+      (layers "B.Cu" "B.Mask") (net 3 "VBAT"))
+    (pad "P4" smd circle (at  3.75 5.0) (size 1.5 1.5)
+      (layers "B.Cu" "B.Mask") (net 1 "GND"))
+
+    ;;; Mounting / alignment holes M1.2, GND ring
+    (pad "H1" thru_hole circle (at -13.0 0.0) (size 1.8 1.8) (drill 1.2)
+      (layers "*.Cu" "*.Mask") (net 1 "GND"))
+    (pad "H2" thru_hole circle (at  13.0 0.0) (size 1.8 1.8) (drill 1.2)
+      (layers "*.Cu" "*.Mask") (net 1 "GND"))
+
+    (fp_text reference "REF**" (at 0 -7.5) (layer "F.SilkS")
+      (effects (font (size 0.7 0.7) (thickness 0.1))) (hide yes))
+    (fp_text value "ZAP_NFC_Link_Housing" (at 0 7.5) (layer "F.Fab")
+      (effects (font (size 0.7 0.7) (thickness 0.1))) (hide yes))
+  )
+
+  ;;; ── U1  ESP32-C3 QFN32  5×5mm  0.5mm pitch ──────────────────────────────
+  ;;; Position: (-7.0, 0.0).  Pin 1 marker at top-left.
+  ;;; LEFT side  pins 1-8 (top→bottom): x=-2.75
+  ;;; BOTTOM side pins 9-16 (left→right): y=+2.75
+  ;;; RIGHT side  pins 17-24 (bottom→top): x=+2.75
+  ;;; TOP side    pins 25-32 (right→left): y=-2.75
+  ;;; Pad 33 = exposed thermal GND
+  (footprint "ESP32C3_QFN32_5x5" (layer "F.Cu")
+    (at -7.0 0.0)
+    (fp_text reference "U1" (at 0 -3.5) (layer "F.SilkS")
+      (effects (font (size 0.6 0.6) (thickness 0.1))))
+    (fp_text value "ESP32-C3" (at 0 3.5) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+
+    ;;; Courtyard
+    (fp_rect (start -3.1 -3.1) (end 3.1 3.1) (layer "F.CrtYd") (width 0.05) (fill no))
+    ;;; Fab outline with pin-1 chamfer
+    (fp_line (start -2.5 -2.0) (end -2.5 2.5)  (layer "F.Fab") (width 0.1))
+    (fp_line (start -2.5  2.5) (end  2.5 2.5)  (layer "F.Fab") (width 0.1))
+    (fp_line (start  2.5  2.5) (end  2.5 -2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start  2.5 -2.5) (end -2.0 -2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start -2.0 -2.5) (end -2.5 -2.0) (layer "F.Fab") (width 0.1))
+
+    ;;; LEFT side: pads 1-8 (x=-2.75, y=-1.75..+1.75 step 0.5)
+    ;;; Pad size 0.65×0.28: long axis in X (perpendicular to left edge)
+    (pad "1"  smd rect (at -2.75 -1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2"  smd rect (at -2.75 -1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "3"  smd rect (at -2.75 -0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 5 "SPI_SCK"))
+    (pad "4"  smd rect (at -2.75 -0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 6 "SPI_MOSI"))
+    (pad "5"  smd rect (at -2.75  0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 7 "SPI_MISO"))
+    (pad "6"  smd rect (at -2.75  0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 8 "SPI_NSS"))
+    (pad "7"  smd rect (at -2.75  1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 9 "NFC_IRQ"))
+    (pad "8"  smd rect (at -2.75  1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 10 "NFC_NRST"))
+
+    ;;; BOTTOM side: pads 9-16 (y=+2.75, x=-1.75..+1.75 step 0.5)
+    ;;; Pad size 0.28×0.65: long axis in Y (perpendicular to bottom edge)
+    (pad "9"  smd rect (at -1.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 15 "I2C_SDA"))
+    (pad "10" smd rect (at -1.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 16 "I2C_SCL"))
+    (pad "11" smd rect (at -0.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "12" smd rect (at -0.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "13" smd rect (at  0.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "14" smd rect (at  0.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 17 "HAPTIC"))
+    (pad "15" smd rect (at  1.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 19 "LED_R"))
+    (pad "16" smd rect (at  1.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 20 "LED_G"))
+
+    ;;; RIGHT side: pads 17-24 (x=+2.75, y=+1.75..-1.75 step -0.5)
+    (pad "17" smd rect (at 2.75  1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 21 "LED_B"))
+    (pad "18" smd rect (at 2.75  1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "19" smd rect (at 2.75  0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "20" smd rect (at 2.75  0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "21" smd rect (at 2.75 -0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "22" smd rect (at 2.75 -0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "23" smd rect (at 2.75 -1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "24" smd rect (at 2.75 -1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+
+    ;;; TOP side: pads 25-32 (y=-2.75, x=+1.75..-1.75 step -0.5)
+    (pad "25" smd rect (at  1.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "26" smd rect (at  1.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "27" smd rect (at  0.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "28" smd rect (at  0.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "29" smd rect (at -0.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "30" smd rect (at -0.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "31" smd rect (at -1.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "32" smd rect (at -1.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+
+    ;;; Exposed thermal pad
+    (pad "33" smd rect (at 0 0) (size 3.6 3.6)
+      (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND")
+      (thermal_bridge_angle 45))
+  )
+
+  ;;; ── U2  ST25R3911B QFN32  5×5mm  0.5mm pitch ────────────────────────────
+  ;;; Position: (3.5, -1.5).  Near FPC antenna pads.
+  (footprint "ST25R3911B_QFN32_5x5" (layer "F.Cu")
+    (at 3.5 -1.5)
+    (fp_text reference "U2" (at 0 -3.5) (layer "F.SilkS")
+      (effects (font (size 0.6 0.6) (thickness 0.1))))
+    (fp_text value "ST25R3911B" (at 0 3.5) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+
+    (fp_rect (start -3.1 -3.1) (end 3.1 3.1) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_line (start -2.5 -2.0) (end -2.5  2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start -2.5  2.5) (end  2.5  2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start  2.5  2.5) (end  2.5 -2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start  2.5 -2.5) (end -2.0 -2.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start -2.0 -2.5) (end -2.5 -2.0) (layer "F.Fab") (width 0.1))
+
+    ;;; LEFT (pins 1-8): VDD/GND/SPI control/NFC control
+    (pad "1"  smd rect (at -2.75 -1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "2"  smd rect (at -2.75 -1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "3"  smd rect (at -2.75 -0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 8 "SPI_NSS"))
+    (pad "4"  smd rect (at -2.75 -0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 6 "SPI_MOSI"))
+    (pad "5"  smd rect (at -2.75  0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 5 "SPI_SCK"))
+    (pad "6"  smd rect (at -2.75  0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 7 "SPI_MISO"))
+    (pad "7"  smd rect (at -2.75  1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 9 "NFC_IRQ"))
+    (pad "8"  smd rect (at -2.75  1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 10 "NFC_NRST"))
+
+    ;;; BOTTOM (pins 9-16): oscillator, PA supply, test
+    (pad "9"  smd rect (at -1.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "10" smd rect (at -1.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "11" smd rect (at -0.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "12" smd rect (at -0.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "13" smd rect (at  0.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "14" smd rect (at  0.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "15" smd rect (at  1.25 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "16" smd rect (at  1.75 2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+
+    ;;; RIGHT (pins 17-24): VDD_IO, antenna TX/RX
+    (pad "17" smd rect (at 2.75  1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "18" smd rect (at 2.75  1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 28 "NFC_TXA_OUT"))
+    (pad "19" smd rect (at 2.75  0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 12 "NFC_TXB"))
+    (pad "20" smd rect (at 2.75  0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "21" smd rect (at 2.75 -0.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "22" smd rect (at 2.75 -0.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 13 "NFC_RXA"))
+    (pad "23" smd rect (at 2.75 -1.25) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 14 "NFC_RXB"))
+    (pad "24" smd rect (at 2.75 -1.75) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+
+    ;;; TOP (pins 25-32): VDD_A, GND
+    (pad "25" smd rect (at  1.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "26" smd rect (at  1.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "27" smd rect (at  0.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "28" smd rect (at  0.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "29" smd rect (at -0.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "30" smd rect (at -0.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "31" smd rect (at -1.25 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "32" smd rect (at -1.75 -2.75) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+
+    (pad "33" smd rect (at 0 0) (size 3.6 3.6)
+      (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND")
+      (thermal_bridge_angle 45))
+  )
+
+  ;;; ── U3  ATECC608A  MA-UDFN8  2×3mm  0.65mm pitch ────────────────────────
+  ;;; Position: (7.5, 2.5).  4 pads per long side.
+  ;;; Long axis along X (3mm), short axis along Y (2mm).
+  ;;; Left side pins 1-4 (x=-1.2, y=-0.975..-0.975 by 0.65)
+  ;;; Right side pins 5-8 (x=+1.2, y=+0.975..−0.975 by -0.65)
+  ;;; Pad size 0.5mm(X) × 0.9mm(Y) — long axis perpendicular to package edge
+  (footprint "ATECC608A_UDFN8" (layer "F.Cu")
+    (at 7.5 2.5)
+    (fp_text reference "U3" (at 0 -2.0) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "ATECC608A" (at 0 2.0) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.6 -1.35) (end 1.6 1.35) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_line (start -1.0 -1.5) (end  1.0 -1.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start  1.0 -1.5) (end  1.0  1.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start  1.0  1.5) (end -1.0  1.5) (layer "F.Fab") (width 0.1))
+    (fp_line (start -1.0  1.5) (end -1.0 -1.0) (layer "F.Fab") (width 0.1))
+    (fp_line (start -1.0 -1.0) (end -0.5 -1.5) (layer "F.Fab") (width 0.1))
+
+    ;;; Left side (pads 1-4 top→bottom): pin 1 = NC, 2 = VCC, 3 = GND, 4 = SDA
+    (pad "1" smd rect (at -1.2 -0.975) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "2" smd rect (at -1.2 -0.325) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "3" smd rect (at -1.2  0.325) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "4" smd rect (at -1.2  0.975) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 15 "I2C_SDA"))
+
+    ;;; Right side (pads 5-8 bottom→top): pin 5 = SCL, 6 = NC, 7 = NC, 8 = NC
+    (pad "5" smd rect (at 1.2  0.975) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 16 "I2C_SCL"))
+    (pad "6" smd rect (at 1.2  0.325) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "7" smd rect (at 1.2 -0.325) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+    (pad "8" smd rect (at 1.2 -0.975) (size 0.9 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 0 ""))
+  )
+
+  ;;; ── U4  DRV2605L  YZF-10  2.5×2.5mm ─────────────────────────────────────
+  ;;; Position: (-2.5, 1.5).  In gap between U1 and U2.
+  ;;; 3 pads on top/bottom + 2 pads on left/right = 10 + 1 thermal.
+  ;;; Pad pitch 0.5mm on top/bottom (3 pads), 0.65mm on left/right (2 pads).
+  (footprint "DRV2605L_YZF10" (layer "F.Cu")
+    (at -2.5 1.5)
+    (fp_text reference "U4" (at 0 -2.0) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "DRV2605L" (at 0 2.0) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.6 -1.6) (end 1.6 1.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_rect (start -1.25 -1.25) (end 1.25 1.25) (layer "F.Fab") (width 0.1) (fill no))
+
+    ;;; TOP side 3 pads (y=-1.5, x=-0.5/0/+0.5): VDD, GND, IN/TRIG
+    (pad "1" smd rect (at -0.5 -1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.0 -1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "3" smd rect (at  0.5 -1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 17 "HAPTIC"))
+
+    ;;; RIGHT side 2 pads (x=+1.5, y=+0.325/-0.325): SDA, SCL
+    (pad "4" smd rect (at 1.5  0.325) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 15 "I2C_SDA"))
+    (pad "5" smd rect (at 1.5 -0.325) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 16 "I2C_SCL"))
+
+    ;;; BOTTOM side 3 pads (y=+1.5): OUTP, OUTN, GND
+    (pad "6"  smd rect (at  0.5 1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 18 "HAPTIC_DRV"))
+    (pad "7"  smd rect (at  0.0 1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "8"  smd rect (at -0.5 1.5) (size 0.28 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+
+    ;;; LEFT side 2 pads (x=-1.5): EN, GND
+    (pad "9"  smd rect (at -1.5 -0.325) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "10" smd rect (at -1.5  0.325) (size 0.65 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+
+    ;;; Thermal pad
+    (pad "11" smd rect (at 0 0) (size 1.5 1.5)
+      (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; ── U5  MCP73831  SOT-23-5 ───────────────────────────────────────────────
+  ;;; Position: (-12.0, -3.5).  Power section near J1 LiPo.
+  ;;; Pin 1=STAT, 2=VSS/GND, 3=VDD/VBUS, 4=PROG, 5=VBAT
+  ;;; SOT-23-5: 3 pads on one side (y=+1.4), 2 pads other side (y=-1.4)
+  (footprint "MCP73831_SOT235" (layer "F.Cu")
+    (at -12.0 -3.5)
+    (fp_text reference "U5" (at 0 -2.2) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "MCP73831" (at 0 2.2) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.9 -1.8) (end 1.9 1.8) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_rect (start -1.45 -0.8) (end 1.45 0.8) (layer "F.Fab") (width 0.1) (fill no))
+
+    ;;; Bottom row (y=+1.4): pins 1, 2, 3
+    (pad "1" smd rect (at -0.95 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 26 "CHG_STAT"))
+    (pad "2" smd rect (at  0.00 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "3" smd rect (at  0.95 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 4 "VBUS"))
+
+    ;;; Top row (y=-1.4): pins 4, 5
+    (pad "4" smd rect (at -0.475 -1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 25 "PROG"))
+    (pad "5" smd rect (at  0.475 -1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+  )
+
+  ;;; ── U6  AP2112K-3.3  SOT-25 ──────────────────────────────────────────────
+  ;;; Position: (-8.0, -3.5).
+  ;;; Pin 1=EN/LDO_EN, 2=GND, 3=VIN/VBAT, 4=GND, 5=VOUT/VCC_3V3
+  (footprint "AP2112K_SOT25" (layer "F.Cu")
+    (at -8.0 -3.5)
+    (fp_text reference "U6" (at 0 -2.2) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "AP2112K-3.3" (at 0 2.2) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.9 -1.8) (end 1.9 1.8) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_rect (start -1.45 -0.8) (end 1.45 0.8) (layer "F.Fab") (width 0.1) (fill no))
+
+    ;;; Bottom row (y=+1.4): pins 1, 2, 3
+    (pad "1" smd rect (at -0.95 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 27 "LDO_EN"))
+    (pad "2" smd rect (at  0.00 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "3" smd rect (at  0.95 1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+
+    ;;; Top row (y=-1.4): pins 4, 5
+    (pad "4" smd rect (at -0.475 -1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "5" smd rect (at  0.475 -1.4) (size 0.55 1.3) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+  )
+
+  ;;; ── D1  LED RGB  0606 ────────────────────────────────────────────────────
+  ;;; Position: (12.0, 0.0).  Common cathode. 4 pads.
+  ;;; Pad 1=LED_R_ANODE, 2=GND(cathode), 3=LED_B_ANODE, 4=LED_G_ANODE
+  (footprint "LED_RGB_0606" (layer "F.Cu")
+    (at 12.0 0.0)
+    (fp_text reference "D1" (at 0 -1.5) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "LED_RGB_0606" (at 0 1.5) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.1 -1.1) (end 1.1 1.1) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_rect (start -0.8 -0.8) (end 0.8 0.8) (layer "F.Fab") (width 0.1) (fill no))
+
+    (pad "1" smd rect (at -0.45 -0.45) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 22 "LED_R_ANODE"))
+    (pad "2" smd rect (at  0.45 -0.45) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+    (pad "3" smd rect (at  0.45  0.45) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 24 "LED_B_ANODE"))
+    (pad "4" smd rect (at -0.45  0.45) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 23 "LED_G_ANODE"))
+  )
+
+  ;;; ── J1  LiPo connector  JST-PH 2-pin  1.25mm pitch ──────────────────────
+  ;;; Position: (-12.5, 2.5).  Pin 1=VBAT(+), Pin 2=GND(-)
+  (footprint "JST_PH_2pin" (layer "F.Cu")
+    (at -12.5 2.5)
+    (fp_text reference "J1" (at 0 -2.5) (layer "F.SilkS")
+      (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "LiPo_JST-PH" (at 0 2.5) (layer "F.Fab")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (fp_rect (start -1.5 -1.75) (end 1.5 1.75) (layer "F.CrtYd") (width 0.05) (fill no))
+    (fp_rect (start -0.85 -1.25) (end 0.85 1.25) (layer "F.Fab") (width 0.1) (fill no))
+    (fp_text user "+" (at -0.625 0) (layer "F.SilkS")
+      (effects (font (size 0.4 0.4) (thickness 0.07))))
+
+    (pad "1" smd rect (at -0.625 0) (size 1.0 1.75) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+    (pad "2" smd rect (at  0.625 0) (size 1.0 1.75) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; ── RESISTORS  0402  (1.0mm × 0.5mm, pad 0.55×0.7 at ±0.5mm) ──────────
+
+  ;;; R1  33Ω  LED_R → LED_R_ANODE
+  (footprint "R_0402" (layer "F.Cu") (at 10.0 -1.5) (descr "33R LED_R")
+    (fp_text reference "R1" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "33" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 19 "LED_R"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 22 "LED_R_ANODE"))
+  )
+
+  ;;; R2  33Ω  LED_G → LED_G_ANODE
+  (footprint "R_0402" (layer "F.Cu") (at 10.0 0.0) (descr "33R LED_G")
+    (fp_text reference "R2" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "33" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 20 "LED_G"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 23 "LED_G_ANODE"))
+  )
+
+  ;;; R3  33Ω  LED_B → LED_B_ANODE
+  (footprint "R_0402" (layer "F.Cu") (at 10.0 1.5) (descr "33R LED_B")
+    (fp_text reference "R3" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "33" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 21 "LED_B"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 24 "LED_B_ANODE"))
+  )
+
+  ;;; R4  10kΩ  VCC_3V3 → SPI_NSS  (idle-high pull-up)
+  (footprint "R_0402" (layer "F.Cu") (at 0.5 -4.5) (descr "10k SPI_NSS pull-up")
+    (fp_text reference "R4" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "10k" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 8 "SPI_NSS"))
+  )
+
+  ;;; R5  10kΩ  VCC_3V3 → NFC_NRST  (reset pull-up, active-low)
+  (footprint "R_0402" (layer "F.Cu") (at 1.5 -4.5) (descr "10k NFC_NRST pull-up")
+    (fp_text reference "R5" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "10k" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 10 "NFC_NRST"))
+  )
+
+  ;;; R6  4.7kΩ  VCC_3V3 → I2C_SDA  (I2C pull-up)
+  (footprint "R_0402" (layer "F.Cu") (at 9.0 1.0) (descr "4k7 I2C_SDA pull-up")
+    (fp_text reference "R6" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "4k7" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 15 "I2C_SDA"))
+  )
+
+  ;;; R7  4.7kΩ  VCC_3V3 → I2C_SCL  (I2C pull-up)
+  (footprint "R_0402" (layer "F.Cu") (at 9.0 2.0) (descr "4k7 I2C_SCL pull-up")
+    (fp_text reference "R7" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "4k7" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 16 "I2C_SCL"))
+  )
+
+  ;;; R8  20kΩ  PROG → GND  (MCP73831 charge current: 1000/20k = 50mA)
+  (footprint "R_0402" (layer "F.Cu") (at -13.5 -4.5) (descr "20k PROG→GND 50mA")
+    (fp_text reference "R8" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "20k" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 25 "PROG"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; R9  100kΩ  VBAT → LDO_EN  (AP2112K always-on tie)
+  (footprint "R_0402" (layer "F.Cu") (at -6.0 -4.5) (descr "100k VBAT→LDO_EN")
+    (fp_text reference "R9" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100k" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 27 "LDO_EN"))
+  )
+
+  ;;; ── CAPACITORS ────────────────────────────────────────────────────────────
+
+  ;;; 0402 helper: pads at ±0.5mm, size 0.55×0.7
+  ;;; 0603 helper: pads at ±0.8mm, size 0.9×1.0
+  ;;; 0805 helper: pads at ±1.0mm, size 1.4×1.4
+
+  ;;; C1  10µF 0805  VBAT bulk decoupling
+  (footprint "C_0805" (layer "F.Cu") (at -11.5 3.5) (descr "10u VBAT bulk")
+    (fp_text reference "C1" (at 0 -1.3) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "10uF" (at 0 1.3) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.7 -1.2) (end 1.7 1.2) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+    (pad "2" smd rect (at  1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C2  100nF 0402  VBAT local decoupling
+  (footprint "C_0402" (layer "F.Cu") (at -10.5 3.5) (descr "100n VBAT")
+    (fp_text reference "C2" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100nF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C3  1µF 0402  LDO input decoupling (VBAT side of AP2112K)
+  (footprint "C_0402" (layer "F.Cu") (at -7.5 -4.5) (descr "1u LDO VIN")
+    (fp_text reference "C3" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "1uF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 3 "VBAT"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C4  1µF 0402  LDO output decoupling (VCC_3V3 side of AP2112K)
+  (footprint "C_0402" (layer "F.Cu") (at -5.0 -4.5) (descr "1u LDO VOUT")
+    (fp_text reference "C4" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "1uF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C5  10µF 0805  VCC_3V3 bulk
+  (footprint "C_0805" (layer "F.Cu") (at -3.0 -4.5) (descr "10u VCC bulk")
+    (fp_text reference "C5" (at 0 -1.3) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "10uF" (at 0 1.3) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.7 -1.2) (end 1.7 1.2) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C6  100nF 0402  VCC_3V3 local
+  (footprint "C_0402" (layer "F.Cu") (at -1.0 -4.5) (descr "100n VCC")
+    (fp_text reference "C6" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100nF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C7  100nF 0402  ST25R3911B local VCC
+  (footprint "C_0402" (layer "F.Cu") (at 3.5 -4.5) (descr "100n ST25R")
+    (fp_text reference "C7" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100nF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C8  4.7µF 0603  ST25R3911B bulk VCC
+  (footprint "C_0603" (layer "F.Cu") (at 2.0 -4.5) (descr "4u7 ST25R bulk")
+    (fp_text reference "C8" (at 0 -1.1) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "4.7uF" (at 0 1.1) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.4 -0.9) (end 1.4 0.9) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.8 0) (size 0.9 1.0) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.8 0) (size 0.9 1.0) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C9  100nF 0402  ESP32-C3 local VCC
+  (footprint "C_0402" (layer "F.Cu") (at -9.0 -4.5) (descr "100n ESP32")
+    (fp_text reference "C9" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100nF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C10  10µF 0805  ESP32-C3 bulk VCC
+  (footprint "C_0805" (layer "F.Cu") (at -9.5 3.5) (descr "10u ESP32 bulk")
+    (fp_text reference "C10" (at 0 -1.3) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "10uF" (at 0 1.3) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.7 -1.2) (end 1.7 1.2) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  1.0 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C11  100nF 0402  ATECC608A local VCC
+  (footprint "C_0402" (layer "F.Cu") (at 9.5 2.5) (descr "100n ATECC")
+    (fp_text reference "C11" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "100nF" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "VCC_3V3"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; C12  4.7µF 0603  VBUS input decoupling (wireless charger Rx output)
+  (footprint "C_0603" (layer "F.Cu") (at -13.0 -4.5) (descr "4u7 VBUS")
+    (fp_text reference "C12" (at 0 -1.1) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "4.7uF" (at 0 1.1) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.4 -0.9) (end 1.4 0.9) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.8 0) (size 0.9 1.0) (layers "F.Cu" "F.Paste" "F.Mask") (net 4 "VBUS"))
+    (pad "2" smd rect (at  0.8 0) (size 0.9 1.0) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; ── GND COPPER POUR  In1.Cu  (full board minus edge clearance) ───────────
+  (zone (net 1) (net_name "GND") (layer "In1.Cu") (tstamp "zone-gnd-in1")
+    (connect_pads (clearance 0.3))
+    (min_thickness 0.25)
+    (filled_areas_thickness no)
+    (fill (thermal_gap 0.5) (thermal_bridge_width 0.3))
+    (polygon
+      (pts
+        (xy -14.75 -5.75)
+        (xy  14.75 -5.75)
+        (xy  14.75  5.75)
+        (xy -14.75  5.75)
+      )
+    )
+  )
+
+  ;;; ── VCC_3V3 COPPER POUR  In2.Cu  (full board, same outline) ─────────────
+  (zone (net 2) (net_name "VCC_3V3") (layer "In2.Cu") (tstamp "zone-vcc-in2")
+    (connect_pads (clearance 0.3))
+    (min_thickness 0.25)
+    (filled_areas_thickness no)
+    (fill (thermal_gap 0.5) (thermal_bridge_width 0.3))
+    (polygon
+      (pts
+        (xy -14.75 -5.75)
+        (xy  14.75 -5.75)
+        (xy  14.75  5.75)
+        (xy -14.75  5.75)
+      )
+    )
+  )
+
+  ;;; ── NFC ANTENNA LOOP  B.Cu  (single turn, pour, 0.5mm trace equiv) ───────
+  ;;; Dimensions: outer 28×10mm, inset 1mm from Edge.Cuts, R=1.0mm corners.
+  ;;; Routed as a copper zone on B.Cu poured as a track, width 0.5mm.
+  ;;; Connect TXA/TXB/RXA/RXB to antenna matching network pads (add discrete
+  ;;; matching Ls/Cs in final layout per ST25R3911B application note AN2972).
+  (gr_line (start -14.0  4.75) (end  14.0  4.75) (layer "B.Cu") (width 0.5) (net 29))
+  (gr_line (start -14.0 -4.75) (end  14.0 -4.75) (layer "B.Cu") (width 0.5) (net 30))
+  (gr_line (start -14.75 -4.0) (end -14.75  4.0) (layer "B.Cu") (width 0.5) (net 29))
+  (gr_line (start  14.75 -4.0) (end  14.75  4.0) (layer "B.Cu") (width 0.5) (net 30))
+
+  ;;; Design-rule annotations
+  (gr_text "VERIFY QFN32 pin maps against datasheets before manufacture"
+    (at 0 0) (layer "Cmts.User")
+    (effects (font (size 0.7 0.7) (thickness 0.1))))
+  (gr_text "Route F.Cu signals after netlist import in KiCad PcbNew"
+    (at 0 1.2) (layer "Cmts.User")
+    (effects (font (size 0.7 0.7) (thickness 0.1))))
+
+  ;;; ── NFC MATCHING NETWORK ─────────────────────────────────────────────────
+  ;;; R10 (7.75, -1.5)   0°  — 0Ω damping jumper, TXA path, populate on first spin.
+  ;;; C13 (9.0,  -3.0)   0°  — DNI series cap, TXA path.
+  ;;; C14 (7.75, -0.25)  0°  — DNI series cap, TXB path.
+  ;;; C15 (11.75, -2.5) 90°  — DNI shunt cap, ANT2 to GND.
+
+  (footprint "R_0402" (layer "F.Cu") (at 7.75 -1.5) (descr "0R NFC TXA damping jumper")
+    (fp_text reference "R10" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "0R" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 28 "NFC_TXA_OUT"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Paste" "F.Mask") (net 11 "NFC_TXA"))
+  )
+
+  (footprint "C_0402" (layer "F.Cu") (at 9.0 -3.0) (descr "DNI series cap NFC TXA")
+    (fp_text reference "C13" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "DNI" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 11 "NFC_TXA"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 29 "NFC_ANT1"))
+  )
+
+  (footprint "C_0402" (layer "F.Cu") (at 7.75 -0.25) (descr "DNI series cap NFC TXB")
+    (fp_text reference "C14" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "DNI" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 12 "NFC_TXB"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 30 "NFC_ANT2"))
+  )
+
+  (footprint "C_0402" (layer "F.Cu") (at 11.75 -2.5 90) (descr "DNI shunt cap ANT2 to GND")
+    (fp_text reference "C15" (at 0 -0.9) (layer "F.SilkS") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_text value "DNI" (at 0 0.9) (layer "F.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))))
+    (fp_rect (start -1.0 -0.6) (end 1.0 0.6) (layer "F.CrtYd") (width 0.05) (fill no))
+    (pad "1" smd rect (at -0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 30 "NFC_ANT2"))
+    (pad "2" smd rect (at  0.5 0) (size 0.55 0.7) (layers "F.Cu" "F.Mask") (net 1 "GND"))
+  )
+
+  ;;; ── TEST POINTS (B.Cu, THT 1.0×1.0 mm, 0.6 mm drill) ────────────────────
+  ;;; Placed along the board bottom edge (y=4.5) on B.Cu — top face is under
+  ;;; the steel housing, so bottom-side probe access is intentional.
+  ;;; All courtyard extremities at y≤5.35, within the y=6.0 board boundary.
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at 8.0 4.5)
+    (fp_text reference "TP_TXA" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 11 "NFC_TXA"))
+  )
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at 10.0 4.5)
+    (fp_text reference "TP_TXB" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 12 "NFC_TXB"))
+  )
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at -11.0 4.5)
+    (fp_text reference "TP_IRQ" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 9 "NFC_IRQ"))
+  )
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at -9.0 4.5)
+    (fp_text reference "TP_CS" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 8 "SPI_NSS"))
+  )
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at -7.0 4.5)
+    (fp_text reference "TP_3V3" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 2 "VCC_3V3"))
+  )
+
+  (footprint "TestPoint_THTPad_1.0x1.0mm" (layer "B.Cu") (at -5.0 4.5)
+    (fp_text reference "TP_GND" (at 0 -1.2) (layer "B.SilkS") (effects (font (size 0.5 0.5) (thickness 0.08))))
+    (fp_text value "TestPoint" (at 0 1.2) (layer "B.Fab") (effects (font (size 0.4 0.4) (thickness 0.07))) (hide yes))
+    (fp_circle (center 0 0) (end 0.5 0) (layer "B.Fab") (width 0.1))
+    (fp_circle (center 0 0) (end 0.85 0) (layer "B.CrtYd") (width 0.05))
+    (pad "1" thru_hole circle (at 0 0) (size 1.0 1.0) (drill 0.6)
+      (layers "*.Cu" "*.Mask") (net 1 "GND"))
+  )
+
+  ;;; ── NFC ANTENNA PLANE VOIDS ──────────────────────────────────────────────
+  ;;; Voids both internal copper planes across the 28×10 mm antenna region.
+  ;;; A solid plane 0.36 mm above the antenna at 13.56 MHz acts as a
+  ;;; distributed capacitor, shifts resonant frequency, and crushes Q.
+  ;;; After loading, press B (Fill All Zones) and verify in 3D viewer.
+  (rule_area
+    (layer "In1.Cu")
+    (name "NFC_ANTENNA_VOID_GND")
+    (hatch edge 0.508)
+    (connect_pads (clearance 0))
+    (fill (thermal_gap 0.5) (thermal_bridge_width 0.5))
+    (keepout (copper_fill not_allowed))
+    (polygon (pts
+      (xy -14 -5) (xy 14 -5)
+      (xy 14  5)  (xy -14  5)
+    ))
+  )
+
+  (rule_area
+    (layer "In2.Cu")
+    (name "NFC_ANTENNA_VOID_VCC")
+    (hatch edge 0.508)
+    (connect_pads (clearance 0))
+    (fill (thermal_gap 0.5) (thermal_bridge_width 0.5))
+    (keepout (copper_fill not_allowed))
+    (polygon (pts
+      (xy -14 -5) (xy 14 -5)
+      (xy 14  5)  (xy -14  5)
+    ))
+  )
+)

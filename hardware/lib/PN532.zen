@@ -1,0 +1,10 @@
+# Stub for NXP PN532 NFC controller.
+Package = enum("HVQFN-32", "TSSOP-32")
+package = config(Package, default=Package("HVQFN-32"))
+
+VCC    = io(Net)
+GND    = io(Net)
+SDA    = io(Net)
+SCL    = io(Net)
+IRQ    = io(Net)
+RSTPDN = io(Net)

@@ -1,0 +1,1810 @@
+** Drc report for /home/raf3/Rafund/zap-bracelet/hardware/ZapBracelet.kicad_pcb **
+** Created on 2026-06-02 10:31:44 **
+
+** Found 384 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-8.0000 mm, -5.7000 mm): Reference 'U6'
+    @(-7.5000 mm, -5.4000 mm): Reference 'C3'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-14.5000 mm, -5.5000 mm): Polygon on F.Silkscreen
+    @(-13.5000 mm, -5.4000 mm): Reference 'R8'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-14.5000 mm, -5.5000 mm): Polygon on F.Silkscreen
+    @(-13.0000 mm, -5.6000 mm): Reference 'C12'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-13.5000 mm, -5.4000 mm): Reference 'R8'
+    @(-13.0000 mm, -5.6000 mm): Reference 'C12'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(2.0000 mm, -5.6000 mm): Reference 'C8'
+    @(1.5000 mm, -5.4000 mm): Reference 'R5'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(3.5000 mm, -5.0000 mm): Reference 'U2'
+    @(3.5000 mm, -5.4000 mm): Reference 'C7'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(8.0000 mm, 3.3000 mm): Reference 'TP_TXA'
+    @(10.0000 mm, 3.3000 mm): Reference 'TP_TXB'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-7.0000 mm, 3.3000 mm): Reference 'TP_3V3'
+    @(-5.0000 mm, 3.3000 mm): Reference 'TP_GND'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-11.0000 mm, 3.3000 mm): Reference 'TP_IRQ'
+    @(-9.0000 mm, 3.3000 mm): Reference 'TP_CS'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(-9.0000 mm, 3.3000 mm): Reference 'TP_CS'
+    @(-7.0000 mm, 3.3000 mm): Reference 'TP_3V3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-14.5000 mm, -5.5000 mm): Polygon on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(0.0000 mm, -4.5000 mm): Footprint Text 'ZAP' of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(0.0000 mm, 4.5000 mm): Footprint Text 'ZAP-NFC-PCB-v2.0' of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(3.5000 mm, -5.0000 mm): Reference 'U2'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-2.5000 mm, -0.5000 mm): Reference 'U4'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-12.0000 mm, -5.7000 mm): Reference 'U5'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-8.0000 mm, -5.7000 mm): Reference 'U6'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(12.0000 mm, -1.5000 mm): Reference 'D1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-12.5000 mm, 0.0000 mm): Reference 'J1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-13.1250 mm, 2.5000 mm): Footprint Text '+' of J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(10.0000 mm, -2.4000 mm): Reference 'R1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(10.0000 mm, -0.9000 mm): Reference 'R2'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(10.0000 mm, 0.6000 mm): Reference 'R3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(9.0000 mm, 0.1000 mm): Reference 'R6'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(9.0000 mm, 1.1000 mm): Reference 'R7'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-11.5000 mm, 2.2000 mm): Reference 'C1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-10.5000 mm, 2.6000 mm): Reference 'C2'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-7.5000 mm, -5.4000 mm): Reference 'C3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-5.0000 mm, -5.4000 mm): Reference 'C4'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-1.0000 mm, -5.4000 mm): Reference 'C6'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-9.0000 mm, -5.4000 mm): Reference 'C9'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(9.5000 mm, 1.6000 mm): Reference 'C11'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(-13.0000 mm, -5.6000 mm): Reference 'C12'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(7.7500 mm, -2.4000 mm): Reference 'R10'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(7.7500 mm, -1.1500 mm): Reference 'C14'
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-3.7500 mm, 5.0000 mm): Pad P1 [GND] of REF** on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-1.2500 mm, 5.0000 mm): Pad P2 [VBAT] of REF** on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-9.0000 mm, 4.5000 mm): PTH pad 1 [SPI_NSS] of TP_CS
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-7.0000 mm, 4.5000 mm): PTH pad 1 [VCC_3V3] of TP_3V3
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-5.0000 mm, 4.5000 mm): PTH pad 1 [GND] of TP_GND
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(1.2500 mm, 5.0000 mm): Pad P3 [VBAT] of REF** on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(3.7500 mm, 5.0000 mm): Pad P4 [GND] of REF** on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(8.0000 mm, 4.5000 mm): PTH pad 1 [NFC_TXA] of TP_TXA
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(10.0000 mm, 4.5000 mm): PTH pad 1 [NFC_TXB] of TP_TXB
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(13.0000 mm, 0.0000 mm): PTH pad H2 [GND] of REF**
+    @(12.4500 mm, 0.4500 mm): Pad 3 [LED_B_ANODE] of D1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.7500 mm, 2.7500 mm): Pad 9 [I2C_SDA] of U1 on F.Cu
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.2500 mm, 2.7500 mm): Pad 10 [I2C_SCL] of U1 on F.Cu
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-4.2500 mm, 1.7500 mm): Pad 17 [LED_B] of U1 on F.Cu
+    @(-4.0000 mm, 1.8250 mm): Pad 10 [GND] of U4 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-4.2500 mm, 1.2500 mm): Pad 18 [GND] of U1 on F.Cu
+    @(-4.0000 mm, 1.1750 mm): Pad 9 [VCC_3V3] of U4 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-6.7500 mm, -2.7500 mm): Pad 28 [VCC_3V3] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.2500 mm, -2.7500 mm): Pad 29 [<no net>] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.7500 mm, -2.7500 mm): Pad 30 [<no net>] of U1 on F.Cu
+    @(-8.0000 mm, -2.1000 mm): Pad 2 [GND] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.7500 mm, -2.7500 mm): Pad 32 [VCC_3V3] of U1 on F.Cu
+    @(-8.9500 mm, -2.1000 mm): Pad 1 [LDO_EN] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Pad 33 [GND] of U1 on F.Cu
+    @(-8.9500 mm, -2.1000 mm): Pad 1 [LDO_EN] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Pad 33 [GND] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(4.2500 mm, -4.2500 mm): Pad 27 [VCC_3V3] of U2 on F.Cu
+    @(4.0000 mm, -4.5000 mm): Pad 2 [GND] of C7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(3.2500 mm, -4.2500 mm): Pad 29 [VCC_3V3] of U2 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(2.7500 mm, -4.2500 mm): Pad 30 [GND] of U2 on F.Cu
+    @(3.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 2.8250 mm): Pad 6 [<no net>] of U3 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 1.0000 mm): Pad 1 [VCC_3V3] of R6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 1.0000 mm): Pad 2 [I2C_SDA] of R6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-11.5250 mm, -4.9000 mm): Pad 5 [VBAT] of U5 on F.Cu
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.4750 mm, -4.9000 mm): Pad 4 [GND] of U6 on F.Cu
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+    @(-7.0000 mm, -4.5000 mm): Pad 2 [GND] of C3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+    @(-12.5000 mm, 3.5000 mm): Pad 1 [VBAT] of C1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+    @(9.5000 mm, 1.0000 mm): Pad 2 [I2C_SDA] of R6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(0.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R4 on F.Cu
+    @(-0.5000 mm, -4.5000 mm): Pad 2 [GND] of C6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(1.0000 mm, -4.5000 mm): Pad 2 [SPI_NSS] of R4 on F.Cu
+    @(1.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(1.0000 mm, -4.5000 mm): Pad 2 [SPI_NSS] of R4 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+    @(10.0000 mm, 2.5000 mm): Pad 2 [GND] of C11 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-14.0000 mm, -4.5000 mm): Pad 1 [PROG] of R8 on F.Cu
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-6.5000 mm, -4.5000 mm): Pad 1 [VBAT] of R9 on F.Cu
+    @(-7.0000 mm, -4.5000 mm): Pad 2 [GND] of C3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-5.5000 mm, -4.5000 mm): Pad 2 [LDO_EN] of R9 on F.Cu
+    @(-5.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C4 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-10.0000 mm, 3.5000 mm): Pad 2 [GND] of C2 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+    @(-8.5000 mm, -4.5000 mm): Pad 2 [GND] of C9 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-4.5000 mm, -4.5000 mm): Pad 2 [GND] of C4 on F.Cu
+    @(-4.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-2.0000 mm, -4.5000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(-1.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C6 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(3.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C7 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; Severity: error
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+    @(-9.0000 mm, 4.5000 mm): PTH pad 1 [SPI_NSS] of TP_CS
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(0.0000 mm, 4.5000 mm): Footprint Text 'ZAP-NFC-PCB-v2.0' of REF**
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(0.0000 mm, 4.5000 mm): Footprint Text 'ZAP-NFC-PCB-v2.0' of REF**
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-7.0000 mm, -3.5000 mm): Reference 'U1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(3.5000 mm, -5.0000 mm): Reference 'U2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(7.5000 mm, 0.5000 mm): Reference 'U3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-2.5000 mm, -0.5000 mm): Reference 'U4'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-12.0000 mm, -5.7000 mm): Reference 'U5'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-8.0000 mm, -5.7000 mm): Reference 'U6'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(12.0000 mm, -1.5000 mm): Reference 'D1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-12.5000 mm, 0.0000 mm): Reference 'J1'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-13.1250 mm, 2.5000 mm): Footprint Text '+' of J1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-13.1250 mm, 2.5000 mm): Footprint Text '+' of J1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(10.0000 mm, -2.4000 mm): Reference 'R1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(10.0000 mm, -2.4000 mm): Reference 'R1'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(10.0000 mm, -0.9000 mm): Reference 'R2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(10.0000 mm, -0.9000 mm): Reference 'R2'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(10.0000 mm, 0.6000 mm): Reference 'R3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(10.0000 mm, 0.6000 mm): Reference 'R3'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(0.5000 mm, -5.4000 mm): Reference 'R4'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(0.5000 mm, -5.4000 mm): Reference 'R4'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(1.5000 mm, -5.4000 mm): Reference 'R5'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(1.5000 mm, -5.4000 mm): Reference 'R5'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(9.0000 mm, 0.1000 mm): Reference 'R6'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(9.0000 mm, 0.1000 mm): Reference 'R6'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(9.0000 mm, 1.1000 mm): Reference 'R7'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(9.0000 mm, 1.1000 mm): Reference 'R7'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-13.5000 mm, -5.4000 mm): Reference 'R8'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-13.5000 mm, -5.4000 mm): Reference 'R8'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-6.0000 mm, -5.4000 mm): Reference 'R9'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-6.0000 mm, -5.4000 mm): Reference 'R9'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-11.5000 mm, 2.2000 mm): Reference 'C1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-11.5000 mm, 2.2000 mm): Reference 'C1'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-10.5000 mm, 2.6000 mm): Reference 'C2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-10.5000 mm, 2.6000 mm): Reference 'C2'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-7.5000 mm, -5.4000 mm): Reference 'C3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-7.5000 mm, -5.4000 mm): Reference 'C3'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-5.0000 mm, -5.4000 mm): Reference 'C4'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-5.0000 mm, -5.4000 mm): Reference 'C4'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-3.0000 mm, -5.8000 mm): Reference 'C5'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-3.0000 mm, -5.8000 mm): Reference 'C5'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-1.0000 mm, -5.4000 mm): Reference 'C6'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-1.0000 mm, -5.4000 mm): Reference 'C6'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(3.5000 mm, -5.4000 mm): Reference 'C7'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(3.5000 mm, -5.4000 mm): Reference 'C7'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(2.0000 mm, -5.6000 mm): Reference 'C8'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(2.0000 mm, -5.6000 mm): Reference 'C8'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-9.0000 mm, -5.4000 mm): Reference 'C9'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-9.0000 mm, -5.4000 mm): Reference 'C9'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-9.5000 mm, 2.2000 mm): Reference 'C10'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-9.5000 mm, 2.2000 mm): Reference 'C10'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(9.5000 mm, 1.6000 mm): Reference 'C11'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(9.5000 mm, 1.6000 mm): Reference 'C11'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(-13.0000 mm, -5.6000 mm): Reference 'C12'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-13.0000 mm, -5.6000 mm): Reference 'C12'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(7.7500 mm, -2.4000 mm): Reference 'R10'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(7.7500 mm, -2.4000 mm): Reference 'R10'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(9.0000 mm, -3.9000 mm): Reference 'C13'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(9.0000 mm, -3.9000 mm): Reference 'C13'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(7.7500 mm, -1.1500 mm): Reference 'C14'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(7.7500 mm, -1.1500 mm): Reference 'C14'
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0700 mm)
+    Rule: board setup constraints silk text thickness; Severity: warning
+    @(10.8500 mm, -2.5000 mm): Reference 'C15'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(10.8500 mm, -2.5000 mm): Reference 'C15'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(8.0000 mm, 3.3000 mm): Reference 'TP_TXA'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(10.0000 mm, 3.3000 mm): Reference 'TP_TXB'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-11.0000 mm, 3.3000 mm): Reference 'TP_IRQ'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-9.0000 mm, 3.3000 mm): Reference 'TP_CS'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-7.0000 mm, 3.3000 mm): Reference 'TP_3V3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(-5.0000 mm, 3.3000 mm): Reference 'TP_GND'
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; Severity: error
+    @(-14.2500 mm, 4.6890 mm): Arc on Edge.Cuts
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; Severity: error
+    @(14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+[invalid_outline]: Board has malformed outline (self-intersecting)
+    Local override; Severity: error
+    @(15.0000 mm, -4.5000 mm): Line on Edge.Cuts
+    @(14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; Severity: error
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; Severity: error
+    @(-13.5000 mm, 6.0000 mm): Line on Edge.Cuts
+[invalid_outline]: Board has malformed outline (self-intersecting)
+    Local override; Severity: error
+    @(14.2500 mm, 4.6890 mm): Arc on Edge.Cuts
+    @(15.0000 mm, -4.5000 mm): Line on Edge.Cuts
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.5000 mm, 1.5000 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.0000 mm, -3.5000 mm): Footprint U5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-8.0000 mm, -3.5000 mm): Footprint U6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.0000 mm, 0.0000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.5000 mm, 2.5000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.0000 mm, -1.5000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.0000 mm, 0.0000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(0.5000 mm, -4.5000 mm): Footprint R4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(1.5000 mm, -4.5000 mm): Footprint R5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.0000 mm, 1.0000 mm): Footprint R6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.0000 mm, 2.0000 mm): Footprint R7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.5000 mm, -4.5000 mm): Footprint R8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.0000 mm, -4.5000 mm): Footprint R9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-11.5000 mm, 3.5000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-10.5000 mm, 3.5000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.5000 mm, -4.5000 mm): Footprint C3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.0000 mm, -4.5000 mm): Footprint C4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-3.0000 mm, -4.5000 mm): Footprint C5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.0000 mm, -4.5000 mm): Footprint C6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.5000 mm, -4.5000 mm): Footprint C7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.0000 mm, -4.5000 mm): Footprint C8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-9.0000 mm, -4.5000 mm): Footprint C9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-9.5000 mm, 3.5000 mm): Footprint C10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.5000 mm, 2.5000 mm): Footprint C11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.0000 mm, -4.5000 mm): Footprint C12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.7500 mm, -1.5000 mm): Footprint R10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.0000 mm, -3.0000 mm): Footprint C13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.7500 mm, -0.2500 mm): Footprint C14
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(11.7500 mm, -2.5000 mm): Footprint C15
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(8.0000 mm, 4.5000 mm): Footprint TP_TXA
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.0000 mm, 4.5000 mm): Footprint TP_TXB
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-11.0000 mm, 4.5000 mm): Footprint TP_IRQ
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-9.0000 mm, 4.5000 mm): Footprint TP_CS
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.0000 mm, 4.5000 mm): Footprint TP_3V3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.0000 mm, 4.5000 mm): Footprint TP_GND
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, 4.6890 mm): Arc on Edge.Cuts
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-14.0000 mm, -4.7500 mm): Track [NFC_ANT2] on B.Cu, length 28.0000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-15.0000 mm, -4.5000 mm): Line on Edge.Cuts
+    @(-14.7500 mm, -4.0000 mm): Track [NFC_ANT1] on B.Cu, length 8.0000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(15.0000 mm, -4.5000 mm): Line on Edge.Cuts
+    @(14.7500 mm, -4.0000 mm): Track [NFC_ANT2] on B.Cu, length 8.0000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(-3.7500 mm, 5.0000 mm): Pad P1 [GND] of REF** on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(-1.2500 mm, 5.0000 mm): Pad P2 [VBAT] of REF** on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(1.2500 mm, 5.0000 mm): Pad P3 [VBAT] of REF** on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(3.7500 mm, 5.0000 mm): Pad P4 [GND] of REF** on B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-14.5000 mm, -5.5000 mm): Polygon on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-12.0000 mm, -5.7000 mm): Reference 'U5'
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-11.5250 mm, -4.9000 mm): Pad 5 [VBAT] of U5 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-8.0000 mm, -5.7000 mm): Reference 'U6'
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-8.4750 mm, -4.9000 mm): Pad 4 [GND] of U6 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-13.5000 mm, -5.4000 mm): Reference 'R8'
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2243 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-14.0000 mm, -4.5000 mm): Pad 1 [PROG] of R8 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2016 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4243 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, 4.6890 mm): Arc on Edge.Cuts
+    @(-12.5000 mm, 3.5000 mm): Pad 1 [VBAT] of C1 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(-13.5000 mm, -6.0000 mm): Line on Edge.Cuts
+    @(-3.0000 mm, -5.8000 mm): Reference 'C5'
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(-14.2500 mm, -4.6890 mm): Arc on Edge.Cuts
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; Severity: error
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; Severity: error
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; Severity: error
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[malformed_courtyard]: Footprint has malformed courtyard (self-intersecting)
+    Local override; Severity: error
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; Severity: error
+    @(0.0000 mm, 0.0000 mm): Footprint REF**
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+    @(-2.5000 mm, 1.5000 mm): Footprint U4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+    @(-8.0000 mm, -3.5000 mm): Footprint U6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+    @(-11.5000 mm, 3.5000 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+    @(-10.5000 mm, 3.5000 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Footprint U1
+    @(-9.5000 mm, 3.5000 mm): Footprint C10
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+    @(0.5000 mm, -4.5000 mm): Footprint R4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+    @(1.5000 mm, -4.5000 mm): Footprint R5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+    @(3.5000 mm, -4.5000 mm): Footprint C7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -1.5000 mm): Footprint U2
+    @(2.0000 mm, -4.5000 mm): Footprint C8
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+    @(9.0000 mm, 1.0000 mm): Footprint R6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+    @(9.0000 mm, 2.0000 mm): Footprint R7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(7.5000 mm, 2.5000 mm): Footprint U3
+    @(9.5000 mm, 2.5000 mm): Footprint C11
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-12.0000 mm, -3.5000 mm): Footprint U5
+    @(-13.5000 mm, -4.5000 mm): Footprint R8
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-12.0000 mm, -3.5000 mm): Footprint U5
+    @(-13.0000 mm, -4.5000 mm): Footprint C12
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-8.0000 mm, -3.5000 mm): Footprint U6
+    @(-6.0000 mm, -4.5000 mm): Footprint R9
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-8.0000 mm, -3.5000 mm): Footprint U6
+    @(-7.5000 mm, -4.5000 mm): Footprint C3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-8.0000 mm, -3.5000 mm): Footprint U6
+    @(-9.0000 mm, -4.5000 mm): Footprint C9
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(12.0000 mm, 0.0000 mm): Footprint D1
+    @(10.0000 mm, -1.5000 mm): Footprint R1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(12.0000 mm, 0.0000 mm): Footprint D1
+    @(10.0000 mm, 0.0000 mm): Footprint R2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(12.0000 mm, 0.0000 mm): Footprint D1
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-12.5000 mm, 2.5000 mm): Footprint J1
+    @(-11.5000 mm, 3.5000 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-12.5000 mm, 2.5000 mm): Footprint J1
+    @(-10.5000 mm, 3.5000 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-12.5000 mm, 2.5000 mm): Footprint J1
+    @(-9.5000 mm, 3.5000 mm): Footprint C10
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(10.0000 mm, 0.0000 mm): Footprint R2
+    @(9.0000 mm, 1.0000 mm): Footprint R6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+    @(9.0000 mm, 1.0000 mm): Footprint R6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+    @(9.0000 mm, 2.0000 mm): Footprint R7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(10.0000 mm, 1.5000 mm): Footprint R3
+    @(9.5000 mm, 2.5000 mm): Footprint C11
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(0.5000 mm, -4.5000 mm): Footprint R4
+    @(1.5000 mm, -4.5000 mm): Footprint R5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(0.5000 mm, -4.5000 mm): Footprint R4
+    @(-1.0000 mm, -4.5000 mm): Footprint C6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(0.5000 mm, -4.5000 mm): Footprint R4
+    @(2.0000 mm, -4.5000 mm): Footprint C8
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(1.5000 mm, -4.5000 mm): Footprint R5
+    @(2.0000 mm, -4.5000 mm): Footprint C8
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(9.0000 mm, 1.0000 mm): Footprint R6
+    @(9.0000 mm, 2.0000 mm): Footprint R7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(9.0000 mm, 2.0000 mm): Footprint R7
+    @(9.5000 mm, 2.5000 mm): Footprint C11
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-13.5000 mm, -4.5000 mm): Footprint R8
+    @(-13.0000 mm, -4.5000 mm): Footprint C12
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-6.0000 mm, -4.5000 mm): Footprint R9
+    @(-7.5000 mm, -4.5000 mm): Footprint C3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-6.0000 mm, -4.5000 mm): Footprint R9
+    @(-5.0000 mm, -4.5000 mm): Footprint C4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-11.5000 mm, 3.5000 mm): Footprint C1
+    @(-10.5000 mm, 3.5000 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-11.5000 mm, 3.5000 mm): Footprint C1
+    @(-9.5000 mm, 3.5000 mm): Footprint C10
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Footprint C2
+    @(-9.5000 mm, 3.5000 mm): Footprint C10
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-7.5000 mm, -4.5000 mm): Footprint C3
+    @(-9.0000 mm, -4.5000 mm): Footprint C9
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-5.0000 mm, -4.5000 mm): Footprint C4
+    @(-3.0000 mm, -4.5000 mm): Footprint C5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(-3.0000 mm, -4.5000 mm): Footprint C5
+    @(-1.0000 mm, -4.5000 mm): Footprint C6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: error
+    @(3.5000 mm, -4.5000 mm): Footprint C7
+    @(2.0000 mm, -4.5000 mm): Footprint C8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(1.2500 mm, 5.0000 mm): Pad P3 [VBAT] of REF** on B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(13.0000 mm, 0.0000 mm): PTH pad H2 [GND] of REF**
+    @(12.4500 mm, 0.4500 mm): Pad 3 [LED_B_ANODE] of D1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.7500 mm, 2.7500 mm): Pad 9 [I2C_SDA] of U1 on F.Cu
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.2500 mm, 2.7500 mm): Pad 10 [I2C_SCL] of U1 on F.Cu
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-4.2500 mm, 1.7500 mm): Pad 17 [LED_B] of U1 on F.Cu
+    @(-4.0000 mm, 1.8250 mm): Pad 10 [GND] of U4 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-4.2500 mm, 1.2500 mm): Pad 18 [GND] of U1 on F.Cu
+    @(-4.0000 mm, 1.1750 mm): Pad 9 [VCC_3V3] of U4 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1450 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-4.2500 mm, 0.7500 mm): Pad 19 [<no net>] of U1 on F.Cu
+    @(-4.0000 mm, 1.1750 mm): Pad 9 [VCC_3V3] of U4 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-6.7500 mm, -2.7500 mm): Pad 28 [VCC_3V3] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.2500 mm, -2.7500 mm): Pad 29 [<no net>] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.7500 mm, -2.7500 mm): Pad 30 [<no net>] of U1 on F.Cu
+    @(-8.0000 mm, -2.1000 mm): Pad 2 [GND] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.7500 mm, -2.7500 mm): Pad 32 [VCC_3V3] of U1 on F.Cu
+    @(-8.9500 mm, -2.1000 mm): Pad 1 [LDO_EN] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Pad 33 [GND] of U1 on F.Cu
+    @(-8.9500 mm, -2.1000 mm): Pad 1 [LDO_EN] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.0000 mm, 0.0000 mm): Pad 33 [GND] of U1 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(4.2500 mm, -4.2500 mm): Pad 27 [VCC_3V3] of U2 on F.Cu
+    @(4.0000 mm, -4.5000 mm): Pad 2 [GND] of C7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(3.2500 mm, -4.2500 mm): Pad 29 [VCC_3V3] of U2 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(2.7500 mm, -4.2500 mm): Pad 30 [GND] of U2 on F.Cu
+    @(3.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(6.3000 mm, 1.5250 mm): Pad 1 [<no net>] of U3 on F.Cu
+    @(6.3000 mm, 2.1750 mm): Pad 2 [VCC_3V3] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(6.3000 mm, 2.1750 mm): Pad 2 [VCC_3V3] of U3 on F.Cu
+    @(6.3000 mm, 2.8250 mm): Pad 3 [GND] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(6.3000 mm, 2.8250 mm): Pad 3 [GND] of U3 on F.Cu
+    @(6.3000 mm, 3.4750 mm): Pad 4 [I2C_SDA] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 3.4750 mm): Pad 5 [I2C_SCL] of U3 on F.Cu
+    @(8.7000 mm, 2.8250 mm): Pad 6 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.8250 mm): Pad 6 [<no net>] of U3 on F.Cu
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.8250 mm): Pad 6 [<no net>] of U3 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1061 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 2.1750 mm): Pad 7 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(8.5000 mm, 1.0000 mm): Pad 1 [VCC_3V3] of R6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 1.0000 mm): Pad 2 [I2C_SDA] of R6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(8.7000 mm, 1.5250 mm): Pad 8 [<no net>] of U3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.5250 mm, -4.9000 mm): Pad 5 [VBAT] of U5 on F.Cu
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.4750 mm, -4.9000 mm): Pad 4 [GND] of U6 on F.Cu
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+    @(-7.0000 mm, -4.5000 mm): Pad 2 [GND] of C3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+    @(-12.5000 mm, 3.5000 mm): Pad 1 [VBAT] of C1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+    @(9.5000 mm, 1.0000 mm): Pad 2 [I2C_SDA] of R6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(0.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R4 on F.Cu
+    @(-0.5000 mm, -4.5000 mm): Pad 2 [GND] of C6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(1.0000 mm, -4.5000 mm): Pad 2 [SPI_NSS] of R4 on F.Cu
+    @(1.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R5 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(1.0000 mm, -4.5000 mm): Pad 2 [SPI_NSS] of R4 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+    @(9.0000 mm, 2.5000 mm): Pad 1 [VCC_3V3] of C11 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+    @(10.0000 mm, 2.5000 mm): Pad 2 [GND] of C11 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-14.0000 mm, -4.5000 mm): Pad 1 [PROG] of R8 on F.Cu
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-6.5000 mm, -4.5000 mm): Pad 1 [VBAT] of R9 on F.Cu
+    @(-7.0000 mm, -4.5000 mm): Pad 2 [GND] of C3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-5.5000 mm, -4.5000 mm): Pad 2 [LDO_EN] of R9 on F.Cu
+    @(-5.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C4 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-10.0000 mm, 3.5000 mm): Pad 2 [GND] of C2 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+    @(-8.5000 mm, -4.5000 mm): Pad 2 [GND] of C9 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-4.5000 mm, -4.5000 mm): Pad 2 [GND] of C4 on F.Cu
+    @(-4.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C5 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-2.0000 mm, -4.5000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(-1.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C6 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(3.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C7 on F.Cu
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; Severity: error
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+    @(-9.0000 mm, 4.5000 mm): PTH pad 1 [SPI_NSS] of TP_CS
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.0000 mm, -4.7500 mm): Track [NFC_ANT2] on B.Cu, length 28.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.7500 mm, -4.0000 mm): Track [NFC_ANT1] on B.Cu, length 8.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(14.7500 mm, -4.0000 mm): Track [NFC_ANT2] on B.Cu, length 8.0000 mm
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [GND] on GND_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+[isolated_copper]: Isolated copper fill
+    Local override; Severity: warning
+    @(-14.7500 mm, -5.7500 mm): Zone [VCC_3V3] on VCC_PLANE
+
+** Found 108 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.5000 mm, 3.0000 mm): Pad 7 [GND] of U4 on F.Cu
+    @(-3.0000 mm, 3.0000 mm): Pad 8 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.2500 mm, -1.7500 mm): Pad 21 [GND] of U2 on F.Cu
+    @(6.2500 mm, -1.2500 mm): Pad 20 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.2500 mm, 1.2500 mm): Pad 18 [GND] of U1 on F.Cu
+    @(-4.0000 mm, 1.8250 mm): Pad 10 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(4.7500 mm, -4.2500 mm): Pad 26 [GND] of U2 on F.Cu
+    @(4.0000 mm, -4.5000 mm): Pad 2 [GND] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-13.0000 mm, -4.5000 mm): Pad 2 [GND] of R8 on F.Cu
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(2.8000 mm, -4.5000 mm): Pad 2 [GND] of C8 on F.Cu
+    @(3.7500 mm, -4.2500 mm): Pad 28 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(2.7500 mm, -4.2500 mm): Pad 30 [GND] of U2 on F.Cu
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.0000 mm, 4.5000 mm): PTH pad 1 [GND] of TP_GND
+    @(-3.7500 mm, 5.0000 mm): Pad P1 [GND] of REF** on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(1.7500 mm, -4.2500 mm): Pad 32 [GND] of U2 on F.Cu
+    @(0.7500 mm, -3.2500 mm): Pad 1 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.5000 mm, -4.5000 mm): Pad 2 [GND] of C9 on F.Cu
+    @(-7.0000 mm, -4.5000 mm): Pad 2 [GND] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.5000 mm, 3.5000 mm): Pad 2 [GND] of C10 on F.Cu
+    @(-10.0000 mm, 3.5000 mm): Pad 2 [GND] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(4.2500 mm, 1.2500 mm): Pad 14 [GND] of U2 on F.Cu
+    @(2.7500 mm, 1.2500 mm): Pad 11 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.0000 mm, -4.5000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(-0.5000 mm, -4.5000 mm): Pad 2 [GND] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.5000 mm, 1.5000 mm): Pad 11 [GND] of U4 on F.Cu
+    @(-2.5000 mm, 0.0000 mm): Pad 2 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.5000 mm, 3.0000 mm): Pad 7 [GND] of U4 on F.Cu
+    @(-2.5000 mm, 1.5000 mm): Pad 11 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.5000 mm, 1.5000 mm): Pad 11 [GND] of U4 on F.Cu
+    @(-4.0000 mm, 1.8250 mm): Pad 10 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+    @(-10.5000 mm, 3.5000 mm): Pad 2 [GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.2500 mm, -2.7500 mm): Pad 31 [GND] of U1 on F.Cu
+    @(-8.5000 mm, -4.5000 mm): Pad 2 [GND] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-0.5000 mm, -4.5000 mm): Pad 2 [GND] of C6 on F.Cu
+    @(0.7500 mm, -3.2500 mm): Pad 1 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.0000 mm, -2.1000 mm): Pad 2 [GND] of U6 on F.Cu
+    @(-6.2500 mm, -2.7500 mm): Pad 27 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.0000 mm, -2.1000 mm): Pad 2 [GND] of U6 on F.Cu
+    @(-9.7500 mm, -1.2500 mm): Pad 2 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-3.7500 mm, 5.0000 mm): Pad P1 [GND] of REF** on B.Cu
+    @(-3.0000 mm, 3.0000 mm): Pad 8 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-6.2500 mm, -2.7500 mm): Pad 27 [GND] of U1 on F.Cu
+    @(-4.2500 mm, -1.7500 mm): Pad 24 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-13.0000 mm, 0.0000 mm): PTH pad H1 [GND] of REF**
+    @(-12.0000 mm, -2.1000 mm): Pad 2 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, -1.2500 mm): Pad 2 [GND] of U1 on F.Cu
+    @(-12.0000 mm, -2.1000 mm): Pad 2 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-12.2000 mm, -4.5000 mm): Pad 2 [GND] of C12 on F.Cu
+    @(-12.0000 mm, -2.1000 mm): Pad 2 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.5000 mm, 0.0000 mm): Pad 2 [GND] of U4 on F.Cu
+    @(-4.2500 mm, -1.7500 mm): Pad 24 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.5000 mm, -4.5000 mm): Pad 2 [GND] of C4 on F.Cu
+    @(-6.2500 mm, -2.7500 mm): Pad 27 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-2.0000 mm, -4.5000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(-4.5000 mm, -4.5000 mm): Pad 2 [GND] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(4.2500 mm, 1.2500 mm): Pad 14 [GND] of U2 on F.Cu
+    @(6.3000 mm, 2.8250 mm): Pad 3 [GND] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(11.7500 mm, -3.0000 mm): Pad 2 [GND] of C15 on F.Cu
+    @(12.4500 mm, -0.4500 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-13.0000 mm, 0.0000 mm): PTH pad H1 [GND] of REF**
+    @(-11.8750 mm, 2.5000 mm): Pad 2 [GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(3.5000 mm, -1.5000 mm): Pad 33 [GND] of U2 on F.Cu
+    @(3.7500 mm, -4.2500 mm): Pad 28 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(3.5000 mm, -1.5000 mm): Pad 33 [GND] of U2 on F.Cu
+    @(6.2500 mm, -1.2500 mm): Pad 20 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(4.2500 mm, 1.2500 mm): Pad 14 [GND] of U2 on F.Cu
+    @(3.5000 mm, -1.5000 mm): Pad 33 [GND] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(3.7500 mm, 5.0000 mm): Pad P4 [GND] of REF** on B.Cu
+    @(6.3000 mm, 2.8250 mm): Pad 3 [GND] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.3000 mm, 2.8250 mm): Pad 3 [GND] of U3 on F.Cu
+    @(10.0000 mm, 2.5000 mm): Pad 2 [GND] of C11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(10.0000 mm, 2.5000 mm): Pad 2 [GND] of C11 on F.Cu
+    @(12.4500 mm, -0.4500 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.7500 mm, -2.7500 mm): Pad 26 [VCC_3V3] of U1 on F.Cu
+    @(-5.2500 mm, -2.7500 mm): Pad 25 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(3.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+    @(8.5000 mm, 1.0000 mm): Pad 1 [VCC_3V3] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(5.2500 mm, -4.2500 mm): Pad 25 [VCC_3V3] of U2 on F.Cu
+    @(4.2500 mm, -4.2500 mm): Pad 27 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(3.2500 mm, -4.2500 mm): Pad 29 [VCC_3V3] of U2 on F.Cu
+    @(4.2500 mm, -4.2500 mm): Pad 27 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(1.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R5 on F.Cu
+    @(0.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-6.7500 mm, -2.7500 mm): Pad 28 [VCC_3V3] of U1 on F.Cu
+    @(-5.7500 mm, -2.7500 mm): Pad 26 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(2.2500 mm, -4.2500 mm): Pad 31 [VCC_3V3] of U2 on F.Cu
+    @(1.2000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.3000 mm, 2.1750 mm): Pad 2 [VCC_3V3] of U3 on F.Cu
+    @(5.2500 mm, 1.2500 mm): Pad 16 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(5.2500 mm, 1.2500 mm): Pad 16 [VCC_3V3] of U2 on F.Cu
+    @(6.2500 mm, 0.2500 mm): Pad 17 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.7500 mm, -2.7500 mm): Pad 32 [VCC_3V3] of U1 on F.Cu
+    @(-9.7500 mm, -1.7500 mm): Pad 1 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C5 on F.Cu
+    @(-5.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(3.7500 mm, 1.2500 mm): Pad 13 [VCC_3V3] of U2 on F.Cu
+    @(5.2500 mm, 1.2500 mm): Pad 16 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-1.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C6 on F.Cu
+    @(0.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-3.0000 mm, 0.0000 mm): Pad 1 [VCC_3V3] of U4 on F.Cu
+    @(-4.0000 mm, 1.1750 mm): Pad 9 [VCC_3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.2500 mm, -1.2500 mm): Pad 23 [VCC_3V3] of U1 on F.Cu
+    @(-3.0000 mm, 0.0000 mm): Pad 1 [VCC_3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C4 on F.Cu
+    @(-5.2500 mm, -2.7500 mm): Pad 25 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(0.7500 mm, -2.7500 mm): Pad 2 [VCC_3V3] of U2 on F.Cu
+    @(1.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.2500 mm, -2.7500 mm): Pad 25 [VCC_3V3] of U1 on F.Cu
+    @(-4.2500 mm, -1.2500 mm): Pad 23 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C9 on F.Cu
+    @(-8.7500 mm, -2.7500 mm): Pad 32 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.7500 mm, -2.7500 mm): Pad 32 [VCC_3V3] of U1 on F.Cu
+    @(-6.7500 mm, -2.7500 mm): Pad 28 [VCC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-7.5250 mm, -4.9000 mm): Pad 5 [VCC_3V3] of U6 on F.Cu
+    @(-9.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.3000 mm, 2.1750 mm): Pad 2 [VCC_3V3] of U3 on F.Cu
+    @(8.5000 mm, 2.0000 mm): Pad 1 [VCC_3V3] of R7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.0000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C5 on F.Cu
+    @(-1.5000 mm, -4.5000 mm): Pad 1 [VCC_3V3] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-10.5000 mm, 3.5000 mm): Pad 1 [VCC_3V3] of C10 on F.Cu
+    @(-7.0000 mm, 4.5000 mm): PTH pad 1 [VCC_3V3] of TP_3V3
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.0000 mm, 1.1750 mm): Pad 9 [VCC_3V3] of U4 on F.Cu
+    @(-7.0000 mm, 4.5000 mm): PTH pad 1 [VCC_3V3] of TP_3V3
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(5.2500 mm, -4.2500 mm): Pad 25 [VCC_3V3] of U2 on F.Cu
+    @(6.2500 mm, 0.2500 mm): Pad 17 [VCC_3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-6.5000 mm, -4.5000 mm): Pad 1 [VBAT] of R9 on F.Cu
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+    @(-12.5000 mm, 3.5000 mm): Pad 1 [VBAT] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+    @(-6.5000 mm, -4.5000 mm): Pad 1 [VBAT] of R9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-1.2500 mm, 5.0000 mm): Pad P2 [VBAT] of REF** on B.Cu
+    @(1.2500 mm, 5.0000 mm): Pad P3 [VBAT] of REF** on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.0000 mm, -4.5000 mm): Pad 1 [VBAT] of C3 on F.Cu
+    @(-11.5250 mm, -4.9000 mm): Pad 5 [VBAT] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-11.0000 mm, 3.5000 mm): Pad 1 [VBAT] of C2 on F.Cu
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-7.0500 mm, -2.1000 mm): Pad 3 [VBAT] of U6 on F.Cu
+    @(-1.2500 mm, 5.0000 mm): Pad P2 [VBAT] of REF** on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-13.8000 mm, -4.5000 mm): Pad 1 [VBUS] of C12 on F.Cu
+    @(-11.0500 mm, -2.1000 mm): Pad 3 [VBUS] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, -0.7500 mm): Pad 3 [SPI_SCK] of U1 on F.Cu
+    @(0.7500 mm, -1.2500 mm): Pad 5 [SPI_SCK] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, -0.2500 mm): Pad 4 [SPI_MOSI] of U1 on F.Cu
+    @(0.7500 mm, -1.7500 mm): Pad 4 [SPI_MOSI] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, 0.2500 mm): Pad 5 [SPI_MISO] of U1 on F.Cu
+    @(0.7500 mm, -0.7500 mm): Pad 6 [SPI_MISO] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(0.7500 mm, -2.2500 mm): Pad 3 [SPI_NSS] of U2 on F.Cu
+    @(1.0000 mm, -4.5000 mm): Pad 2 [SPI_NSS] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, 0.7500 mm): Pad 6 [SPI_NSS] of U1 on F.Cu
+    @(-9.0000 mm, 4.5000 mm): PTH pad 1 [SPI_NSS] of TP_CS
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(0.7500 mm, -2.2500 mm): Pad 3 [SPI_NSS] of U2 on F.Cu
+    @(-9.7500 mm, 0.7500 mm): Pad 6 [SPI_NSS] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, 1.2500 mm): Pad 7 [NFC_IRQ] of U1 on F.Cu
+    @(-11.0000 mm, 4.5000 mm): PTH pad 1 [NFC_IRQ] of TP_IRQ
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(0.7500 mm, -0.2500 mm): Pad 7 [NFC_IRQ] of U2 on F.Cu
+    @(-9.7500 mm, 1.2500 mm): Pad 7 [NFC_IRQ] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(0.7500 mm, 0.2500 mm): Pad 8 [NFC_NRST] of U2 on F.Cu
+    @(2.0000 mm, -4.5000 mm): Pad 2 [NFC_NRST] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-9.7500 mm, 1.7500 mm): Pad 8 [NFC_NRST] of U1 on F.Cu
+    @(0.7500 mm, 0.2500 mm): Pad 8 [NFC_NRST] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(8.5000 mm, -3.0000 mm): Pad 1 [NFC_TXA] of C13 on F.Cu
+    @(8.2500 mm, -1.5000 mm): Pad 2 [NFC_TXA] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(8.2500 mm, -1.5000 mm): Pad 2 [NFC_TXA] of R10 on F.Cu
+    @(8.0000 mm, 4.5000 mm): PTH pad 1 [NFC_TXA] of TP_TXA
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(7.2500 mm, -0.2500 mm): Pad 1 [NFC_TXB] of C14 on F.Cu
+    @(6.2500 mm, -0.7500 mm): Pad 19 [NFC_TXB] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(10.0000 mm, 4.5000 mm): PTH pad 1 [NFC_TXB] of TP_TXB
+    @(7.2500 mm, -0.2500 mm): Pad 1 [NFC_TXB] of C14 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.3000 mm, 3.4750 mm): Pad 4 [I2C_SDA] of U3 on F.Cu
+    @(9.5000 mm, 1.0000 mm): Pad 2 [I2C_SDA] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-1.0000 mm, 1.8250 mm): Pad 4 [I2C_SDA] of U4 on F.Cu
+    @(6.3000 mm, 3.4750 mm): Pad 4 [I2C_SDA] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-1.0000 mm, 1.8250 mm): Pad 4 [I2C_SDA] of U4 on F.Cu
+    @(-8.7500 mm, 2.7500 mm): Pad 9 [I2C_SDA] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(8.7000 mm, 3.4750 mm): Pad 5 [I2C_SCL] of U3 on F.Cu
+    @(9.5000 mm, 2.0000 mm): Pad 2 [I2C_SCL] of R7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-1.0000 mm, 1.1750 mm): Pad 5 [I2C_SCL] of U4 on F.Cu
+    @(-8.2500 mm, 2.7500 mm): Pad 10 [I2C_SCL] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(8.7000 mm, 3.4750 mm): Pad 5 [I2C_SCL] of U3 on F.Cu
+    @(-1.0000 mm, 1.1750 mm): Pad 5 [I2C_SCL] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-6.2500 mm, 2.7500 mm): Pad 14 [HAPTIC] of U1 on F.Cu
+    @(-2.0000 mm, 0.0000 mm): Pad 3 [HAPTIC] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.7500 mm, 2.7500 mm): Pad 15 [LED_R] of U1 on F.Cu
+    @(9.5000 mm, -1.5000 mm): Pad 1 [LED_R] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-5.2500 mm, 2.7500 mm): Pad 16 [LED_G] of U1 on F.Cu
+    @(9.5000 mm, 0.0000 mm): Pad 1 [LED_G] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-4.2500 mm, 1.7500 mm): Pad 17 [LED_B] of U1 on F.Cu
+    @(9.5000 mm, 1.5000 mm): Pad 1 [LED_B] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(10.5000 mm, -1.5000 mm): Pad 2 [LED_R_ANODE] of R1 on F.Cu
+    @(11.5500 mm, -0.4500 mm): Pad 1 [LED_R_ANODE] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(10.5000 mm, 0.0000 mm): Pad 2 [LED_G_ANODE] of R2 on F.Cu
+    @(11.5500 mm, 0.4500 mm): Pad 4 [LED_G_ANODE] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(10.5000 mm, 1.5000 mm): Pad 2 [LED_B_ANODE] of R3 on F.Cu
+    @(12.4500 mm, 0.4500 mm): Pad 3 [LED_B_ANODE] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-14.0000 mm, -4.5000 mm): Pad 1 [PROG] of R8 on F.Cu
+    @(-12.4750 mm, -4.9000 mm): Pad 4 [PROG] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-8.9500 mm, -2.1000 mm): Pad 1 [LDO_EN] of U6 on F.Cu
+    @(-5.5000 mm, -4.5000 mm): Pad 2 [LDO_EN] of R9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(6.2500 mm, -0.2500 mm): Pad 18 [NFC_TXA_OUT] of U2 on F.Cu
+    @(7.2500 mm, -1.5000 mm): Pad 1 [NFC_TXA_OUT] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-14.7500 mm, -4.0000 mm): Track [NFC_ANT1] on B.Cu, length 8.0000 mm
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(-14.0000 mm, 4.7500 mm): Track [NFC_ANT1] on B.Cu, length 28.0000 mm
+    @(9.5000 mm, -3.0000 mm): Pad 2 [NFC_ANT1] of C13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(14.7500 mm, -4.0000 mm): Track [NFC_ANT2] on B.Cu, length 8.0000 mm
+    @(-14.0000 mm, -4.7500 mm): Track [NFC_ANT2] on B.Cu, length 28.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(11.7500 mm, -2.0000 mm): Pad 1 [NFC_ANT2] of C15 on F.Cu
+    @(-14.0000 mm, -4.7500 mm): Track [NFC_ANT2] on B.Cu, length 28.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(11.7500 mm, -2.0000 mm): Pad 1 [NFC_ANT2] of C15 on F.Cu
+    @(8.2500 mm, -0.2500 mm): Pad 2 [NFC_ANT2] of C14 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

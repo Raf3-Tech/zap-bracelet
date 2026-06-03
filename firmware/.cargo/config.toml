@@ -1,0 +1,19 @@
+[build]
+target = "riscv32imc-unknown-none-elf"
+
+[target.riscv32imc-unknown-none-elf]
+runner = "espflash flash --monitor"
+rustflags = [
+    "-C", "link-arg=-Tlinkall.x",
+    "-C", "link-arg=-Tdefmt.x",
+    "-C", "link-arg=-Trom_functions.x",
+]
+
+[env]
+DEFMT_LOG = "debug"
+WIFI_SSID          = { value = "CHANGE_ME", force = false }
+WIFI_PASS          = { value = "CHANGE_ME", force = false }
+BACKEND_HOST       = { value = "192.168.1.1", force = false }
+BACKEND_PORT       = { value = "8080", force = false }
+DEVICE_SECRET      = { value = "CHANGE_ME", force = false }
+DEVICE_ID_FALLBACK = { value = "dev-fallback", force = false }

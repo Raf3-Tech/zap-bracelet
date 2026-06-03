@@ -1,0 +1,10 @@
+# Microchip MCP73831 single-cell LiPo charger. SOT-23-5.
+# ICHARGE = 1000V / RPROG. Use 20k for 50 mA (0.5C on 100 mAh cell).
+Package = enum("SOT-23-5")
+package = config(Package, default=Package("SOT-23-5"))
+
+VDD  = io(Net)   # charge input from wireless Rx (~5V)
+VSS  = io(Net)   # ground
+VBAT = io(Net)   # battery terminal
+PROG = io(Net)   # current-programming resistor node (to GND)
+STAT = io(Net)   # charge status, open-drain active low

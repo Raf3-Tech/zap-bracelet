@@ -1,0 +1,246 @@
+# ZAP Bracelet v2 — full PCB schematic
+# Diode Computers Zener HDL
+#
+# v2 canonical pin map (firmware must match exactly):
+#   GPIO0  → SPI_SCK   (ST25R3911B SPI clock)
+#   GPIO1  → SPI_MOSI  (ST25R3911B SPI data in)
+#   GPIO2  → SPI_MISO  (ST25R3911B SPI data out)
+#   GPIO3  → SPI_NSS   (ST25R3911B chip select, active low, output)
+#   GPIO4  → NFC_IRQ   (ST25R3911B interrupt, active low, input)
+#   GPIO5  → NFC_NRST  (ST25R3911B reset, active low, output)
+#   GPIO6  → I2C_SDA   (ATECC608A)
+#   GPIO7  → I2C_SCL   (ATECC608A)
+#   GPIO10 → HAPTIC    (DRV2605L trigger)
+#   GPIO11 → LED_R     (red LED anode via 33Ω)
+#   GPIO12 → LED_G     (green LED anode via 33Ω)
+#   GPIO13 → LED_B     (blue LED anode via 33Ω)
+
+Board(
+    name        = "ZapBracelet",
+    layers      = 4,
+    layout_path = "ZapBracelet.kicad_pcb",
+)
+
+# ── Standard library modules ─────────────────────────────
+Resistor  = Module("@stdlib/generics/Resistor.zen")
+Capacitor = Module("@stdlib/generics/Capacitor.zen")
+
+# ── Local component modules ──────────────────────────────
+ESP32C3  = Module("./lib/ESP32-C3-QFN32.zen")
+ST25R    = Module("./lib/ST25R3911B.zen")
+ATECC    = Module("./lib/ATECC608A.zen")
+MCP      = Module("./lib/MCP73831.zen")
+AP2112   = Module("./lib/AP2112K.zen")
+DRV2605  = Module("./lib/DRV2605L.zen")
+LED_RGB  = Module("./lib/LED_RGB.zen")
+
+# ── Power rails ──────────────────────────────────────────
+VCC  = Power("VCC_3V3", voltage="3.3V")   # regulated 3.3V from U6
+VBAT = Power("VBAT",    voltage="4.2V")   # LiPo cell (~3.7–4.2V)
+GND  = Ground()
+
+# ── SPI nets (ST25R3911B) ────────────────────────────────
+SPI_SCK  = Net("SPI_SCK")
+SPI_MOSI = Net("SPI_MOSI")
+SPI_MISO = Net("SPI_MISO")
+SPI_NSS  = Net("SPI_NSS")
+
+# ── NFC control ──────────────────────────────────────────
+NFC_IRQ  = Net("NFC_IRQ")
+NFC_NRST = Net("NFC_NRST")
+
+# ── NFC antenna (differential, to external flex PCB) ─────
+NFC_TXA_OUT = Net("NFC_TXA_OUT")  # U2 TXA drive, before damping R10
+NFC_TXA  = Net("NFC_TXA")         # post-R10 node (test point TP_TXA here)
+NFC_TXB  = Net("NFC_TXB")
+NFC_RXA  = Net("NFC_RXA")
+NFC_RXB  = Net("NFC_RXB")
+NFC_ANT1 = Net("NFC_ANT1")        # antenna feedpoint A (after series C13)
+NFC_ANT2 = Net("NFC_ANT2")        # antenna feedpoint B (after series C14/shunt C15)
+
+# ── I2C (ATECC608A) ──────────────────────────────────────
+I2C_SDA  = Net("I2C_SDA")
+I2C_SCL  = Net("I2C_SCL")
+
+# ── Haptic ───────────────────────────────────────────────
+HAPTIC     = Net("HAPTIC")
+HAPTIC_DRV = Net("HAPTIC_DRV")
+
+# ── LED ──────────────────────────────────────────────────
+LED_R       = Net("LED_R")
+LED_G       = Net("LED_G")
+LED_B       = Net("LED_B")
+LED_R_ANODE = Net("LED_R_ANODE")
+LED_G_ANODE = Net("LED_G_ANODE")
+LED_B_ANODE = Net("LED_B_ANODE")
+
+# ── Power management ─────────────────────────────────────
+VBUS     = Net("VBUS")      # wireless charge Rx output → MCP73831 VDD
+PROG     = Net("PROG")      # charge-current programming node
+CHG_STAT = Net("CHG_STAT")  # MCP73831 status (open-drain, active low)
+LDO_EN   = Net("LDO_EN")    # AP2112K EN — tied to VBAT (always on)
+
+# ── U1: ESP32-C3 QFN32 ───────────────────────────────────
+ESP32C3(
+    name    = "U1",
+    VCC     = VCC,
+    GND     = GND,
+    GPIO0   = SPI_SCK,
+    GPIO1   = SPI_MOSI,
+    GPIO2   = SPI_MISO,
+    GPIO3   = SPI_NSS,
+    GPIO4   = NFC_IRQ,
+    GPIO5   = NFC_NRST,
+    GPIO6   = I2C_SDA,
+    GPIO7   = I2C_SCL,
+    GPIO10  = HAPTIC,
+    GPIO11  = LED_R,
+    GPIO12  = LED_G,
+    GPIO13  = LED_B,
+)
+
+# ── U2: ST25R3911B NFC frontend ──────────────────────────
+ST25R(
+    name    = "U2",
+    VDD     = VCC,
+    GND     = GND,
+    SCK     = SPI_SCK,
+    MOSI    = SPI_MOSI,
+    MISO    = SPI_MISO,
+    NSS     = SPI_NSS,
+    IRQ     = NFC_IRQ,
+    NRST    = NFC_NRST,
+    TXA     = NFC_TXA_OUT,
+    TXB     = NFC_TXB,
+    RXA     = NFC_RXA,
+    RXB     = NFC_RXB,
+    package = "QFN-32",
+)
+
+# ── U3: ATECC608A secure element ─────────────────────────
+ATECC(
+    name    = "U3",
+    VCC     = VCC,
+    GND     = GND,
+    SDA     = I2C_SDA,
+    SCL     = I2C_SCL,
+    package = "UDFN-8",
+)
+
+# ── U4: DRV2605L haptic driver ────────────────────────────
+DRV2605(
+    name    = "U4",
+    VCC     = VCC,
+    GND     = GND,
+    IN_TRIG = HAPTIC,
+    OUT     = HAPTIC_DRV,
+    package = "YZF-10",
+)
+
+# ── U5: MCP73831 LiPo charger ─────────────────────────────
+MCP(
+    name    = "U5",
+    VDD     = VBUS,
+    VSS     = GND,
+    VBAT    = VBAT,
+    PROG    = PROG,
+    STAT    = CHG_STAT,
+    package = "SOT-23-5",
+)
+
+# ── U6: AP2112K-3.3 LDO (VBAT → VCC_3V3) ────────────────
+AP2112(
+    name    = "U6",
+    VIN     = VBAT,
+    VOUT    = VCC,
+    EN      = LDO_EN,
+    GND     = GND,
+    package = "SOT-25",
+)
+
+# ── D1: RGB LED (common cathode) ─────────────────────────
+LED_RGB(
+    name    = "D1",
+    ANODE_R = LED_R_ANODE,
+    ANODE_G = LED_G_ANODE,
+    ANODE_B = LED_B_ANODE,
+    CATHODE = GND,
+    package = "LED_RGB_0606",
+)
+
+# ── Current-limit resistors ───────────────────────────────
+Resistor(name="R1", value="33",   package="0402", P1=LED_R, P2=LED_R_ANODE)
+Resistor(name="R2", value="33",   package="0402", P1=LED_G, P2=LED_G_ANODE)
+Resistor(name="R3", value="33",   package="0402", P1=LED_B, P2=LED_B_ANODE)
+
+# ── SPI_NSS pull-up (idle high between transactions) ─────
+Resistor(name="R4", value="10k",  package="0402", P1=VCC,  P2=SPI_NSS)
+
+# ── NFC_NRST pull-up (active low → idle high) ────────────
+Resistor(name="R5", value="10k",  package="0402", P1=VCC,  P2=NFC_NRST)
+
+# ── I2C pull-ups (ATECC608A bus) ─────────────────────────
+Resistor(name="R6", value="4.7k", package="0402", P1=VCC,  P2=I2C_SDA)
+Resistor(name="R7", value="4.7k", package="0402", P1=VCC,  P2=I2C_SCL)
+
+# ── MCP73831 charge current: 20k → 50 mA (0.5C on 100 mAh) ─
+Resistor(name="R8", value="20k",  package="0402", P1=PROG, P2=GND)
+
+# ── LDO enable tie: VBAT → EN (always on) ────────────────
+Resistor(name="R9", value="100k", package="0402", P1=VBAT, P2=LDO_EN)
+
+# ── Bulk VBAT decoupling ─────────────────────────────────
+Capacitor(name="C1",  value="10uF",  package="0805", P1=VBAT, P2=GND)
+Capacitor(name="C2",  value="100nF", package="0402", P1=VBAT, P2=GND)
+
+# ── LDO input/output decoupling ──────────────────────────
+Capacitor(name="C3",  value="1uF",   package="0402", P1=VBAT, P2=GND)
+Capacitor(name="C4",  value="1uF",   package="0402", P1=VCC,  P2=GND)
+
+# ── Bulk VCC_3V3 decoupling ───────────────────────────────
+Capacitor(name="C5",  value="10uF",  package="0805", P1=VCC,  P2=GND)
+Capacitor(name="C6",  value="100nF", package="0402", P1=VCC,  P2=GND)
+
+# ── ST25R3911B local decoupling ──────────────────────────
+Capacitor(name="C7",  value="100nF", package="0402", P1=VCC,  P2=GND)
+Capacitor(name="C8",  value="4.7uF", package="0603", P1=VCC,  P2=GND)
+
+# ── ESP32-C3 local decoupling ─────────────────────────────
+Capacitor(name="C9",  value="100nF", package="0402", P1=VCC,  P2=GND)
+Capacitor(name="C10", value="10uF",  package="0805", P1=VCC,  P2=GND)
+
+# ── ATECC608A local decoupling ───────────────────────────
+Capacitor(name="C11", value="100nF", package="0402", P1=VCC,  P2=GND)
+
+# ── VBUS input decoupling (wireless charger Rx output) ───
+Capacitor(name="C12", value="4.7uF", package="0603", P1=VBUS, P2=GND)
+
+# ── NFC antenna matching network ─────────────────────────
+# Topology: U2 TXA → R10 → [NFC_TXA] → C13 → NFC_ANT1 → antenna
+#           U2 TXB → [NFC_TXB] → C14 → NFC_ANT2 → antenna
+#                                        NFC_ANT2 → C15 → GND
+#
+# NOTE: C1/C2/C3 and R1 are already used (LED + decoupling).
+#       These are renumbered R10, C13, C14, C15 to avoid collision.
+#
+# R10: 0Ω damping jumper on TXA path. Populate on first spin.
+#      Remove or replace with tuned resistor if ringing observed.
+Resistor(name="R10", value="0R",  package="0402", P1=NFC_TXA_OUT, P2=NFC_TXA)
+
+# C13/C14: series tuning caps on TXA and TXB paths. DNI — value
+#          set at bench per ST25R3911B AN2972 matching procedure.
+Capacitor(name="C13", value="DNI", package="0402", P1=NFC_TXA,  P2=NFC_ANT1)
+Capacitor(name="C14", value="DNI", package="0402", P1=NFC_TXB,  P2=NFC_ANT2)
+
+# C15: shunt tuning cap to GND on ANT2 side. DNI.
+Capacitor(name="C15", value="DNI", package="0402", P1=NFC_ANT2, P2=GND)
+
+# ── Test points ──────────────────────────────────────────
+TestPoint = Module("@stdlib/generics/TestPoint.zen")
+
+TestPoint(name="TP_TXA", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_TXA)
+TestPoint(name="TP_TXB", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_TXB)
+TestPoint(name="TP_IRQ", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_IRQ)
+TestPoint(name="TP_CS",  package="TestPoint_THTPad_1.0x1.0mm", P1=SPI_NSS)
+TestPoint(name="TP_3V3", package="TestPoint_THTPad_1.0x1.0mm", P1=VCC)
+TestPoint(name="TP_GND", package="TestPoint_THTPad_1.0x1.0mm", P1=GND)

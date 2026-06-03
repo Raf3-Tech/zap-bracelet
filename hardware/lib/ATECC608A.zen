@@ -1,0 +1,8 @@
+# Microchip ATECC608A secure element. I2C interface. 0x60 default address.
+Package = enum("UDFN-8", "SOIC-8")
+package = config(Package, default=Package("UDFN-8"))
+
+VCC = io(Net)
+GND = io(Net)
+SDA = io(Net)
+SCL = io(Net)

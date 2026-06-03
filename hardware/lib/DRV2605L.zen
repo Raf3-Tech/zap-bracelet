@@ -1,0 +1,8 @@
+# Stub for TI DRV2605L haptic motor driver.
+Package = enum("YZF-10", "WSON-10")
+package = config(Package, default=Package("YZF-10"))
+
+VCC     = io(Net)
+GND     = io(Net)
+IN_TRIG = io(Net)
+OUT     = io(Net)
