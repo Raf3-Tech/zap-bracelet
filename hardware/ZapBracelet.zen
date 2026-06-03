@@ -225,22 +225,22 @@ Capacitor(name="C12", value="4.7uF", package="0603", P1=VBUS, P2=GND)
 #
 # R10: 0Ω damping jumper on TXA path. Populate on first spin.
 #      Remove or replace with tuned resistor if ringing observed.
-Resistor(name="R10", value="0R",  package="0402", P1=NFC_TXA_OUT, P2=NFC_TXA)
+Resistor(name="R10", value="0ohm",  package="0402", P1=NFC_TXA_OUT, P2=NFC_TXA)
 
-# C13/C14: series tuning caps on TXA and TXB paths. DNI — value
-#          set at bench per ST25R3911B AN2972 matching procedure.
-Capacitor(name="C13", value="DNI", package="0402", P1=NFC_TXA,  P2=NFC_ANT1)
-Capacitor(name="C14", value="DNI", package="0402", P1=NFC_TXB,  P2=NFC_ANT2)
+# C13/C14: series tuning caps on TXA and TXB paths. Do-not-populate — value is
+#          a placeholder; set at bench per ST25R3911B AN2972 matching procedure.
+Capacitor(name="C13", value="47pF", do_not_populate=True, package="0402", P1=NFC_TXA,  P2=NFC_ANT1)
+Capacitor(name="C14", value="47pF", do_not_populate=True, package="0402", P1=NFC_TXB,  P2=NFC_ANT2)
 
-# C15: shunt tuning cap to GND on ANT2 side. DNI.
-Capacitor(name="C15", value="DNI", package="0402", P1=NFC_ANT2, P2=GND)
+# C15: shunt tuning cap to GND on ANT2 side. Do-not-populate (bench-tuned).
+Capacitor(name="C15", value="47pF", do_not_populate=True, package="0402", P1=NFC_ANT2, P2=GND)
 
 # ── Test points ──────────────────────────────────────────
 TestPoint = Module("@stdlib/generics/TestPoint.zen")
 
-TestPoint(name="TP_TXA", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_TXA)
-TestPoint(name="TP_TXB", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_TXB)
-TestPoint(name="TP_IRQ", package="TestPoint_THTPad_1.0x1.0mm", P1=NFC_IRQ)
-TestPoint(name="TP_CS",  package="TestPoint_THTPad_1.0x1.0mm", P1=SPI_NSS)
-TestPoint(name="TP_3V3", package="TestPoint_THTPad_1.0x1.0mm", P1=VCC)
-TestPoint(name="TP_GND", package="TestPoint_THTPad_1.0x1.0mm", P1=GND)
+TestPoint(name="TP_TXA", variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=NFC_TXA)
+TestPoint(name="TP_TXB", variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=NFC_TXB)
+TestPoint(name="TP_IRQ", variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=NFC_IRQ)
+TestPoint(name="TP_CS",  variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=SPI_NSS)
+TestPoint(name="TP_3V3", variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=VCC)
+TestPoint(name="TP_GND", variant="THTPad_1.0x1.0mm_Drill0.5mm", P1=GND)
