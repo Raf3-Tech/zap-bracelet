@@ -7,7 +7,8 @@ It does two things: extends Afrimax WiFi sessions via a mesh node, and enables c
 payments via Airtel Money and TNM Mpamba (Malawi, MWK only — no USD).
 
 Built by a solo developer using Claude as pair programmer. Stack:
-- `hardware/`  → Zener `.zen` PCB schematics (Diode Computers tooling)
+- `hardware/`  → Zener `.zen` PCB schematics (Diode Computers tooling) — source of truth
+- `schem/`     → Rust DSL compiler: a readable `.schem` cross-check of the connectivity + pin map (emits a KiCad netlist; does not replace Zener)
 - `firmware/`  → Rust `no_std` for ESP32-C3 (`esp-hal 0.20`) — v2 targets ST25R3911B via SPI
 - `backend/`   → Rust Actix-web payment API server
 - `adapters/`  → TypeScript payment provider clients (Airtel, Mpamba, Afrimax)
@@ -31,9 +32,14 @@ Never rewrite a working file to "clean it up" unless I explicitly ask.
 ## Commands you must know
 
 ```bash
-# Hardware (Zener)
+# Hardware (Zener — source of truth)
 pcb build hardware/ZapBracelet.zen          # validate schematic
 pcb layout hardware/ZapBracelet.zen         # open KiCad
+
+# Hardware cross-check (schem DSL)
+cd schem && cargo test                      # run schem compiler tests
+cd schem && cargo run -- build ../hardware/ZapBracelet.schem   # emit KiCad netlist
+bash scripts/check-hardware-pinmap.sh       # assert schem == .zen == firmware pin map
 
 # Firmware (Rust no_std)
 cd firmware && cargo build --release        # compile for riscv32imc-unknown-none-elf
@@ -55,11 +61,12 @@ Always run the relevant build/test command after editing a file. Report failures
 
 **Hardware**
 - All Zener nets follow the naming in `hardware/ZapBracelet.zen` exactly
+- `hardware/ZapBracelet.zen` is the source of truth; `hardware/ZapBracelet.schem` is a cross-check that must mirror the same connectivity + pin map. After any pin/net change run `bash scripts/check-hardware-pinmap.sh`
 - v2 pin map: SPI (GPIO0-3) → ST25R3911B; NFC ctrl GPIO4/5; I2C (GPIO6/7) → ATECC608A; HAPTIC GPIO10; LED R/G/B GPIO11/12/13
 - NFC frontend is ST25R3911B via SPI. Antenna is external flex PCB via 0.5 mm FPC connector
 - Secure element is ATECC608A via I2C (address 0x60)
 - Power path: wireless Rx → VBUS → MCP73831 → VBAT → AP2112K LDO → VCC_3V3
-- Do not add new components without updating the `.zen` schematic first
+- Do not add new components without updating the `.zen` schematic first (and the `.schem` cross-check)
 
 **Firmware**
 - Target: `riscv32imc-unknown-none-elf` — no `std`, no heap allocations

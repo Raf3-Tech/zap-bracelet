@@ -1,0 +1,89 @@
+# ZAP Bracelet v2 — example schematic (teaching/demo for the schem DSL)
+#
+# Mirrors the canonical connectivity in hardware/ZapBracelet.schem: ESP32-C3 with
+# an ST25R3911B NFC frontend over SPI and an ATECC608A secure element over I2C.
+# The full board (passives, power path, antenna matching) lives in
+# hardware/ZapBracelet.zen.
+
+# ── Power nets ──────────────────────────────────────────────────────────────
+net VCC_3V3
+net GND
+
+# ── SPI bus (ESP32-C3 ↔ ST25R3911B) ─────────────────────────────────────────
+net SPI_SCK
+net SPI_MOSI
+net SPI_MISO
+net SPI_NSS
+
+# ── NFC control ──────────────────────────────────────────────────────────────
+net NFC_IRQ
+net NFC_NRST
+
+# ── I2C bus (ESP32-C3 ↔ ATECC608A) ───────────────────────────────────────────
+net I2C_SDA
+net I2C_SCL
+
+# ── Status LED ───────────────────────────────────────────────────────────────
+net LED_R
+net LED_G
+net LED_B
+
+# ── Components ──────────────────────────────────────────────────────────────
+
+component U1 ESP32-C3 {
+  power {
+    vcc: VCC_3V3
+    gnd: GND
+  }
+  gpio {
+    0:  SPI_SCK
+    1:  SPI_MOSI
+    2:  SPI_MISO
+    3:  SPI_NSS
+    4:  NFC_IRQ
+    5:  NFC_NRST
+    6:  I2C_SDA
+    7:  I2C_SCL
+    11: LED_R
+    12: LED_G
+    13: LED_B
+  }
+}
+
+component U2 ST25R3911B {
+  power {
+    vdd: VCC_3V3
+    gnd: GND
+  }
+  spi {
+    sck:  SPI_SCK
+    mosi: SPI_MOSI
+    miso: SPI_MISO
+    nss:  SPI_NSS
+  }
+  irq:  NFC_IRQ
+  nrst: NFC_NRST
+}
+
+component U3 ATECC608A {
+  power {
+    vcc: VCC_3V3
+    gnd: GND
+  }
+  i2c {
+    sda: I2C_SDA
+    scl: I2C_SCL
+  }
+}
+
+component D1 RGB-LED {
+  r:   LED_R
+  g:   LED_G
+  b:   LED_B
+  gnd: GND
+}
+
+# ── Constraints ─────────────────────────────────────────────────────────────
+constraint trace_width >= 0.2mm
+constraint clearance   >= 0.15mm
+constraint max_current <= 500mA

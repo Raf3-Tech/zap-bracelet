@@ -24,6 +24,9 @@ dist/
 *.map
 *.hex
 
+# Generated hardware netlist (emitted by `schem build` from hardware/ZapBracelet.schem)
+hardware/*.net
+
 # IDE / editor
 .vscode/settings.json
 .idea/

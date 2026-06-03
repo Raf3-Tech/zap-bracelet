@@ -2,7 +2,12 @@
 description: Hardware-firmware boundary rules — loaded for all .zen and .rs files
 ---
 
-The Zener schematic and the Rust firmware must always agree on pin assignments.
+The Zener schematic, the `schem` cross-check, and the Rust firmware must always agree on pin assignments.
+
+There are three artifacts describing this boundary:
+- `hardware/ZapBracelet.zen` — Zener schematic, the source of truth (feeds KiCad layout)
+- `hardware/ZapBracelet.schem` — readable cross-check; must mirror the same GPIO → net map
+- `firmware/src/main.rs` — must drive exactly the same GPIO pins
 
 Canonical pin map — v2 (source of truth: `hardware/ZapBracelet.zen`):
 - GPIO0  → SPI_SCK   (ST25R3911B SPI clock)
@@ -20,6 +25,7 @@ Canonical pin map — v2 (source of truth: `hardware/ZapBracelet.zen`):
 
 Rules:
 1. Never change pin assignments in firmware without updating the schematic first
-2. Never change pin assignments in the schematic without updating firmware
+2. Never change pin assignments in the schematic without updating firmware (and the `.schem` cross-check)
 3. When in doubt, the schematic is the source of truth — firmware adapts to hardware
-4. After any pin change, run both `pcb build` and `cargo build --release` before reporting done
+4. After any pin change, run `pcb build`, `cargo build --release`, and
+   `bash scripts/check-hardware-pinmap.sh` (asserts `.zen` == `.schem` == firmware) before reporting done

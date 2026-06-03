@@ -60,6 +60,12 @@ Key primitives:
 - `config()` — declare a configuration parameter for a module
 - `Board()` — top-level board config (layers, layout path)
 
+`hardware/ZapBracelet.zen` is the source of truth. Alongside it,
+`hardware/ZapBracelet.schem` is a readable cross-check written in the `schem` DSL
+(compiler in `schem/`, run `cargo run -- build`). It re-states the connectivity +
+GPIO map and emits a KiCad netlist. The two must agree with each other and with
+firmware — `bash scripts/check-hardware-pinmap.sh` enforces it.
+
 ## Domain knowledge: ESP32-C3 firmware
 
 The ESP32-C3 is a RISC-V MCU. Firmware is `no_std` Rust compiled to
@@ -102,8 +108,10 @@ Never use floats for money. Never accept or display USD.
 **"Update the schematic"**
 1. Edit the relevant `.zen` file
 2. Run `pcb build hardware/ZapBracelet.zen`
-3. If new pins are added, check if `firmware/src/main.rs` pin assignments need updating
-4. Report component count from build output
+3. If pins/nets changed, mirror them in `hardware/ZapBracelet.schem` and update
+   `firmware/src/main.rs` if needed
+4. Run `bash scripts/check-hardware-pinmap.sh` (asserts `.zen` == `.schem` == firmware)
+5. Report component count from build output
 
 **"The NFC isn't reading cards"**
 Check in order:

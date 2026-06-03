@@ -78,7 +78,8 @@ zap-bracelet/
 │   └── Cargo.toml
 │
 ├── hardware/                  # PCB schematic & layout
-│   ├── ZapBracelet.zen        # Zener (Diode Computers) schematic source
+│   ├── ZapBracelet.zen        # Zener (Diode Computers) schematic source — source of truth
+│   ├── ZapBracelet.schem      # schem DSL cross-check (connectivity + pin map)
 │   ├── ZapBracelet.kicad_pcb  # KiCad PCB layout (routed from .zen)
 │   └── lib/                   # Zener component library (.zen modules)
 │       ├── ESP32-C3-QFN32.zen
@@ -217,6 +218,7 @@ flowchart TD
 | Layer | Language | Framework / Tool | Build System | Notes |
 |-------|----------|-----------------|--------------|-------|
 | Hardware | Zener (Python-like DSL) | Diode Computers toolchain | `pcb build` | Exports to KiCad; `.zen` is source of truth |
+| Hardware cross-check | schem (Rust DSL) | pest + clap | `cargo run -- build` | `.schem` → KiCad netlist; `scripts/check-hardware-pinmap.sh` asserts `.zen`==`.schem`==firmware |
 | PCB layout | — | KiCad 7+ | KiCad GUI | B.Cu antenna spiral frozen; F.Cu signals TBD |
 | Firmware | Rust (nightly) | `esp-hal 0.20`, `embassy 0.6` | `cargo build --release` | `no_std`, no heap; target `riscv32imc-unknown-none-elf` |
 | Firmware flash | — | `espflash` / `cargo-espflash` | `cargo run` | Runner configured in `.cargo/config.toml` |
