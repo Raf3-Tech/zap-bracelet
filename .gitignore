@@ -27,6 +27,9 @@ dist/
 # Generated hardware netlist (emitted by `schem build` from hardware/ZapBracelet.schem)
 hardware/*.net
 
+# Generated manufacturing outputs (emitted by `make fab` / scripts/hw-fab.sh)
+hardware/fab/
+
 # IDE / editor
 .vscode/settings.json
 .idea/

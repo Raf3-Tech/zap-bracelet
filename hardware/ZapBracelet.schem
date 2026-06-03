@@ -40,9 +40,14 @@ net I2C_SCL
 net HAPTIC
 
 # ── Status LED ───────────────────────────────────────────────────────────────
+# LED_x is the GPIO-side net; LED_x_ANODE is the LED-side net. The 33Ω series
+# resistors R1–R3 sit between them and live in ZapBracelet.zen (not modelled here).
 net LED_R
 net LED_G
 net LED_B
+net LED_R_ANODE
+net LED_G_ANODE
+net LED_B_ANODE
 
 # ── U1: ESP32-C3 (main SoC) ──────────────────────────────────────────────────
 component U1 ESP32-C3 {
@@ -126,11 +131,11 @@ component U6 AP2112K {
 }
 
 # ── D1: RGB status LED (common cathode) ──────────────────────────────────────
-# Logical connectivity only; the 33Ω series resistors (R1–R3) are in the .zen.
+# Anodes connect to the post-resistor nets (R1–R3 are in the .zen).
 component D1 RGB-LED {
-  r:   LED_R
-  g:   LED_G
-  b:   LED_B
+  r:   LED_R_ANODE
+  g:   LED_G_ANODE
+  b:   LED_B_ANODE
   gnd: GND
 }
 

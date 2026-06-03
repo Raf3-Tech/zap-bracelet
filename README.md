@@ -219,7 +219,8 @@ flowchart TD
 |-------|----------|-----------------|--------------|-------|
 | Hardware | Zener (Python-like DSL) | Diode Computers toolchain | `pcb build` | Exports to KiCad; `.zen` is source of truth |
 | Hardware cross-check | schem (Rust DSL) | pest + clap | `cargo run -- build` | `.schem` → KiCad netlist; `scripts/check-hardware-pinmap.sh` asserts `.zen`==`.schem`==firmware |
-| PCB layout | — | KiCad 7+ | KiCad GUI | B.Cu antenna spiral frozen; F.Cu signals TBD |
+| Hardware pipeline | — | `make` + `kicad-cli` / `pcbnew` | `make hw` | Schematics→Layout→Routing→Ordering with read-only gates; see [`hardware/ORDERING.md`](hardware/ORDERING.md) |
+| PCB layout | — | KiCad 7+ | KiCad GUI | placed; routing in progress (`make routing` for status) |
 | Firmware | Rust (nightly) | `esp-hal 0.20`, `embassy 0.6` | `cargo build --release` | `no_std`, no heap; target `riscv32imc-unknown-none-elf` |
 | Firmware flash | — | `espflash` / `cargo-espflash` | `cargo run` | Runner configured in `.cargo/config.toml` |
 | Backend | Rust (stable 1.81+) | Actix-web 4, sqlx 0.7 | `cargo build` | PostgreSQL via sqlx + chrono; auto-migrates on startup |

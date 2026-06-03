@@ -41,6 +41,11 @@ cd schem && cargo test                      # run schem compiler tests
 cd schem && cargo run -- build ../hardware/ZapBracelet.schem   # emit KiCad netlist
 bash scripts/check-hardware-pinmap.sh       # assert schem == .zen == firmware pin map
 
+# Hardware pipeline: Schematics → Layout → Routing → Ordering (read-only on .kicad_pcb)
+make hw                                     # full pipeline as a status run
+make schematic | make layout | make routing | make drc   # individual stages
+make fab                                    # emit Gerbers/drill/BOM/CPL → hardware/fab/ (see hardware/ORDERING.md)
+
 # Firmware (Rust no_std)
 cd firmware && cargo build --release        # compile for riscv32imc-unknown-none-elf
 cd firmware && espflash flash --monitor     # flash to ESP32-C3
