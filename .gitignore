@@ -40,3 +40,19 @@ hardware/fab/
 # OS
 .DS_Store
 Thumbs.db
+
+# Claude Code internal worktrees
+.claude/worktrees/
+
+# KiCad transient lock / autosave files
+hardware/*.lck
+hardware/~*
+hardware/_autosave-*
+
+# KiCad / routing pipeline logs
+hardware/logs/
+
+# Compiled vitest config (tsc output emitted next to the .ts source)
+adapters/vitest.config.js
+adapters/vitest.config.d.ts
+adapters/vitest.config.d.ts.map
