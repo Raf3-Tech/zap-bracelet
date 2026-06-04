@@ -3,6 +3,7 @@ use sqlx::PgPool;
 use tracing_subscriber::EnvFilter;
 
 mod adapters;
+mod customer_auth;
 mod error;
 mod models;
 mod reader_auth;

@@ -8,6 +8,10 @@ pub enum AppError {
     #[error("not found")]
     NotFound,
     #[error("{0}")]
+    Unauthorized(String),
+    #[error("{0}")]
+    Forbidden(String),
+    #[error("{0}")]
     Unprocessable(String),
     #[error("database: {0}")]
     Db(#[from] sqlx::Error),
@@ -20,6 +24,12 @@ impl actix_web::ResponseError for AppError {
         match self {
             AppError::NotFound => {
                 HttpResponse::NotFound().json(json!({ "error": "not found" }))
+            }
+            AppError::Unauthorized(msg) => {
+                HttpResponse::Unauthorized().json(json!({ "error": msg }))
+            }
+            AppError::Forbidden(msg) => {
+                HttpResponse::Forbidden().json(json!({ "error": msg }))
             }
             AppError::Unprocessable(msg) => {
                 HttpResponse::UnprocessableEntity().json(json!({ "error": msg }))

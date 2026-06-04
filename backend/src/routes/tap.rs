@@ -12,6 +12,10 @@ use crate::uid;
 #[derive(Deserialize)]
 pub struct TapRequest {
     pub uid: String,
+    /// Optional PIN, required only when the tap amount exceeds the account's
+    /// `pin_threshold_tambala`.
+    #[serde(default)]
+    pub pin: Option<String>,
 }
 
 /// POST /tap — called on every NFC card read.
@@ -47,6 +51,47 @@ pub async fn tap(
         .provider
         .parse::<Provider>()
         .map_err(AppError::Unprocessable)?;
+
+    // ── Money-safety guards ────────────────────────────────────────────────
+    // 1. Frozen (lost/stolen) bracelets never pay.
+    if device.frozen {
+        return Err(AppError::Forbidden("device is frozen".into()));
+    }
+
+    // 2. PIN required for taps above the account threshold.
+    if let Some(threshold) = account.pin_threshold_tambala {
+        if amount_tambala > threshold {
+            let provided = body
+                .pin
+                .as_deref()
+                .ok_or_else(|| AppError::Unauthorized("PIN required for this amount".into()))?;
+            let ok = account
+                .pin_hash
+                .as_deref()
+                .map_or(false, |h| h == crate::customer_auth::hash_pin(provided));
+            if !ok {
+                return Err(AppError::Unauthorized("invalid PIN".into()));
+            }
+        }
+    }
+
+    // 3. Daily spending cap (counts today's pending + successful spend).
+    if let Some(limit) = account.daily_limit_tambala {
+        // SUM(bigint) is NUMERIC in Postgres — cast back to BIGINT for i64 decode.
+        let spent: i64 = sqlx::query_scalar(
+            "SELECT COALESCE(SUM(amount_tambala), 0)::BIGINT FROM transactions
+             WHERE account_id = $1 AND status IN ('pending', 'success')
+               AND created_at >= date_trunc('day', NOW())",
+        )
+        .bind(&account.id)
+        .fetch_one(db.get_ref())
+        .await?;
+        if spent + amount_tambala > limit {
+            return Err(AppError::Unprocessable(
+                "daily spending limit exceeded".into(),
+            ));
+        }
+    }
 
     // Idempotency: return existing pending transaction if one was created in
     // the last 30 seconds for this device.
