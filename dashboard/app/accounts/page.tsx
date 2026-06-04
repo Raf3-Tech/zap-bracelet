@@ -1,40 +1,6 @@
 import { api, type Account } from '../../lib/api'
 import { createAccount } from '../actions'
 
-const CARD: React.CSSProperties = {
-  background: '#fff',
-  border: '1px solid #e2e8f0',
-  borderRadius: 10,
-  padding: '20px 24px',
-}
-
-const INPUT: React.CSSProperties = {
-  border: '1px solid #cbd5e1',
-  borderRadius: 6,
-  padding: '7px 12px',
-  fontSize: 13,
-  width: '100%',
-}
-
-const MONO_INPUT: React.CSSProperties = { ...INPUT, fontFamily: 'monospace' }
-
-const BTN: React.CSSProperties = {
-  background: '#B66DFF',
-  color: '#fff',
-  border: 'none',
-  borderRadius: 6,
-  padding: '7px 16px',
-  fontWeight: 600,
-  cursor: 'pointer',
-  fontSize: 13,
-}
-
-const SELECT: React.CSSProperties = {
-  ...INPUT,
-  background: '#fff',
-  cursor: 'pointer',
-}
-
 export default async function AccountsPage({
   searchParams,
 }: {
@@ -49,83 +15,80 @@ export default async function AccountsPage({
 
   const actionError = searchParams.error ? decodeURIComponent(searchParams.error) : null
 
+  const accountRows: [string, React.ReactNode][] = account ? [
+    ['ID',       <span className="mono">{account.id}</span>],
+    ['Phone',    account.phone],
+    ['Provider', <span className="cap">{account.provider}</span>],
+    ['Created',  new Date(account.created_at).toLocaleString('en-GB')],
+  ] : []
+
   return (
     <>
-      <h1 style={{ fontWeight: 700, fontSize: 22, marginBottom: 20 }}>Accounts</h1>
+      <div className="kicker">CUSTOMERS · WALLETS</div>
+      <h1 className="page-head">Accounts</h1>
 
-      {/* Lookup */}
-      <div style={{ ...CARD, marginBottom: 20 }}>
-        <h2 style={{ fontWeight: 600, fontSize: 15, marginBottom: 14 }}>Look up account</h2>
-        <form method="GET" style={{ display: 'flex', gap: 8 }}>
-          <input
-            name="id"
-            defaultValue={searchParams.id ?? ''}
-            placeholder="Account UUID"
-            style={{ ...MONO_INPUT, flex: 1, maxWidth: 380 }}
-          />
-          <button type="submit" style={BTN}>Look up</button>
-        </form>
+      <div className="stack">
+        {/* Lookup */}
+        <div className="panel reveal">
+          <div className="panel-head">Look up account</div>
+          <div className="panel-body">
+            <form method="GET" className="row">
+              <input
+                name="id"
+                defaultValue={searchParams.id ?? ''}
+                placeholder="account UUID"
+                className="input mono"
+                style={{ flex: 1, maxWidth: 400 }}
+              />
+              <button type="submit" className="btn">Look up</button>
+            </form>
 
-        {lookupError && (
-          <div style={{ marginTop: 12, color: '#B83A3F', fontSize: 13 }}>{lookupError}</div>
-        )}
+            {lookupError && <div className="note" style={{ color: 'var(--fail)' }}>{lookupError}</div>}
 
-        {account && (
-          <div style={{ marginTop: 20 }}>
-            {([
-              ['ID',       <span style={{ fontFamily: 'monospace', fontSize: 12 }}>{account.id}</span>],
-              ['Phone',    account.phone],
-              ['Provider', account.provider],
-              ['Created',  new Date(account.created_at).toLocaleString('en-GB')],
-            ] as [string, React.ReactNode][]).map(([label, value]) => (
-              <div key={label} style={{ display: 'flex', borderTop: '1px solid #f1f5f9', padding: '10px 0', gap: 16 }}>
-                <span style={{ color: '#64748b', width: 100, flexShrink: 0, fontWeight: 500, fontSize: 13 }}>{label}</span>
-                <span style={{ fontSize: 13 }}>{value}</span>
-              </div>
-            ))}
-            <div style={{ marginTop: 12 }}>
-              <a href={`/accounts/${account.id}`} style={{ color: '#7B2FBE', fontSize: 13, fontWeight: 500 }}>
-                View full account →
-              </a>
-            </div>
+            {account && (
+              <>
+                <div className="kv" style={{ marginTop: 18 }}>
+                  {accountRows.map(([label, value]) => (
+                    <div key={label} className="kv-row">
+                      <span className="kv-key">{label}</span>
+                      <span className="kv-val">{value}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="note">
+                  <a href={`/accounts/${account.id}`}>view full account ›</a>
+                </div>
+              </>
+            )}
+
+            {!account && !lookupError && !searchParams.id && (
+              <p className="note">› enter an account UUID to look up a registered account</p>
+            )}
           </div>
-        )}
+        </div>
 
-        {!account && !lookupError && !searchParams.id && (
-          <p style={{ marginTop: 12, color: '#94a3b8', fontSize: 13 }}>
-            Enter an account UUID to look up a registered account.
-          </p>
-        )}
-      </div>
+        {/* Create */}
+        <div className="panel reveal" style={{ animationDelay: '80ms' }}>
+          <div className="panel-head">Create new account</div>
+          <div className="panel-body">
+            {actionError && <div className="alert alert--error">{actionError}</div>}
 
-      {/* Create */}
-      <div style={CARD}>
-        <h2 style={{ fontWeight: 600, fontSize: 15, marginBottom: 14 }}>Create new account</h2>
-
-        {actionError && (
-          <div style={{ background: '#FFF0F1', border: '1px solid #FFBDC0', color: '#B83A3F', borderRadius: 6, padding: '10px 14px', marginBottom: 14, fontSize: 13 }}>
-            {actionError}
+            <form action={createAccount} className="form-grid">
+              <label className="field">
+                <span>Phone number *</span>
+                <input name="phone" required placeholder="+265 999 000 000" className="input" />
+              </label>
+              <label className="field">
+                <span>Provider *</span>
+                <select name="provider" required className="select">
+                  <option value="airtel">Airtel Money</option>
+                  <option value="mpamba">TNM Mpamba</option>
+                </select>
+              </label>
+              <div><button type="submit" className="btn">Create account</button></div>
+            </form>
           </div>
-        )}
-
-        <form action={createAccount} style={{ display: 'grid', gap: 12, maxWidth: 360 }}>
-          <label style={{ fontSize: 13 }}>
-            <span style={{ display: 'block', fontWeight: 500, marginBottom: 4, color: '#374151' }}>Phone number *</span>
-            <input name="phone" required placeholder="+265 999 000 000" style={INPUT} />
-          </label>
-
-          <label style={{ fontSize: 13 }}>
-            <span style={{ display: 'block', fontWeight: 500, marginBottom: 4, color: '#374151' }}>Provider *</span>
-            <select name="provider" required style={SELECT}>
-              <option value="airtel">Airtel Money</option>
-              <option value="mpamba">TNM Mpamba</option>
-            </select>
-          </label>
-
-          <div>
-            <button type="submit" style={BTN}>Create account</button>
-          </div>
-        </form>
+        </div>
       </div>
     </>
   )

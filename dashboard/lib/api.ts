@@ -18,6 +18,7 @@ export interface Device {
   label: string | null
   registered_at: string
   amount_tambala: number | null
+  frozen?: boolean
 }
 
 export interface Account {
@@ -25,6 +26,8 @@ export interface Account {
   phone: string
   provider: 'airtel' | 'mpamba'
   created_at: string
+  daily_limit_tambala?: number | null
+  pin_threshold_tambala?: number | null
 }
 
 async function get<T>(path: string): Promise<T> {
@@ -52,6 +55,15 @@ export const api = {
 export function formatMWK(tambala: number): string {
   const mwk = tambala / 100
   return `MWK ${mwk.toLocaleString('en-MW', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+}
+
+/** Parse an MWK string from a form into integer tambala, or null if blank. */
+export function parseMWK(input: string | null | undefined): number | null {
+  const s = (input ?? '').trim()
+  if (s === '') return null
+  const mwk = parseFloat(s)
+  if (!isFinite(mwk) || mwk < 0) return null
+  return Math.round(mwk * 100)
 }
 
 export function statusColor(s: Transaction['status']): string {
