@@ -39,7 +39,7 @@ The project is a full hardware-to-cloud stack:
 | Firmware | Rust `no_std` on ESP32-C3 — reads ISO 14443A UIDs, POSTs to backend over WiFi |
 | Backend | Rust Actix-web API — stores accounts/devices/transactions, delegates payments to sidecar |
 | Payment sidecar | Node.js Express — thin adapter layer for Airtel Money, TNM Mpamba, Afrimax |
-| Dashboard | Next.js web UI — transaction history, device management, account view |
+| Dashboard | Next.js web UI — admin views (transactions, devices, accounts) plus a customer self-service portal (signup/login, bracelet management, spending limits, lost-bracelet freeze, WiFi purchase) |
 
 ---
 
@@ -53,14 +53,15 @@ The project is a full hardware-to-cloud stack:
 - Per-device payment amount configuration
 - 30-second tap deduplication (same bracelet, same pending transaction)
 - Reader authentication via pre-shared device secret
+- Customer self-service: phone+PIN signup/login, bracelet claiming and renaming, daily spending limits, a PIN-required threshold for large taps, and lost/stolen-bracelet freeze (a frozen bracelet is rejected with HTTP 403 before the payment provider is ever contacted)
 
 **ZAP does NOT:**
 
-- Support any currency other than MWK (amounts stored as `u64` tambala; 1 MWK = 100 tambala)
+- Support any currency other than MWK (amounts stored as `u64`/`BIGINT` tambala; 1 MWK = 100 tambala)
 - Move money itself — it delegates to Airtel/Mpamba APIs
 - Handle payment disputes, refunds, or chargebacks
-- Run a mobile app (browser dashboard only)
-- Provide card-present cryptographic proof — the ATECC608A secure element is wired but the driver is a roadmap item
+- Run a mobile app (browser dashboard and customer portal only)
+- Provide card-present cryptographic proof of identity — the ATECC608A secure element's I2C wake/read driver is implemented and its unique per-chip serial is used as the device identity, but the *signing* capability (a cryptographic proof that a given reader, not just a claimed ID, produced a tap) is still a roadmap item
 - Support contactless standards beyond ISO 14443A (no EMV, no MIFARE crypto)
 
 ---
@@ -95,7 +96,7 @@ zap-bracelet/
 │   │   ├── main.rs            # Embassy async entry: WiFi + NFC tap loop
 │   │   ├── nfc.rs             # ST25R3911B SPI driver (ISO 14443A)
 │   │   ├── haptic.rs          # DRV2605L I2C driver
-│   │   └── atecc.rs           # ATECC608A wake stub
+│   │   └── atecc.rs           # ATECC608A I2C wake + serial read (CRC16-checked)
 │   ├── Cargo.toml
 │   ├── rust-toolchain.toml    # nightly, riscv32imc-unknown-none-elf
 │   └── .cargo/config.toml     # build target, espflash runner, env defaults
@@ -139,12 +140,20 @@ zap-bracelet/
 ├── dashboard/                 # Next.js 14 web dashboard
 │   ├── app/
 │   │   ├── layout.tsx         # Root layout with nav
-│   │   ├── page.tsx           # Home / summary
-│   │   ├── transactions/      # Transaction list + detail
-│   │   ├── accounts/          # Account list + detail
-│   │   ├── devices/           # Device list
-│   │   ├── actions.ts         # Server actions
-│   │   └── components/        # NavLink, StatusBadge
+│   │   ├── page.tsx           # Home / summary (admin)
+│   │   ├── transactions/      # Transaction list + detail (admin)
+│   │   ├── accounts/          # Account list + detail (admin)
+│   │   ├── devices/           # Device list (admin)
+│   │   ├── login/, signup/    # Customer auth (phone + PIN)
+│   │   ├── logout/route.ts    # Session teardown
+│   │   ├── account/           # Customer self-service portal
+│   │   │   ├── page.tsx       #   profile + spending limits
+│   │   │   ├── bracelets/     #   claim/rename/freeze bracelets
+│   │   │   ├── security/      #   change PIN
+│   │   │   ├── wifi/          #   buy Afrimax WiFi session
+│   │   │   └── actions.ts     #   server actions calling /api/me/*
+│   │   ├── actions.ts         # Admin server actions
+│   │   └── components/        # NavLink, StatusBadge, TopBar, Clock
 │   ├── lib/api.ts             # Backend API client
 │   ├── package.json
 │   └── Dockerfile
@@ -170,17 +179,17 @@ flowchart TD
     subgraph Reader["ZAP Reader (ESP32-C3)"]
         ST25R["ST25R3911B\nNFC frontend\n(SPI)"]
         FW["Rust Firmware\n(no_std / Embassy)"]
-        ATECC["ATECC608A\nSecure Element\n(I2C — roadmap)"]
+        ATECC["ATECC608A\nSecure Element\n(I2C — serial read done,\nsigning is roadmap)"]
         ST25R -- "UID bytes" --> FW
-        FW -. "wake stub" .-> ATECC
+        FW -. "reads chip serial\nas device identity" .-> ATECC
     end
 
     subgraph Cloud["Server (Docker Compose)"]
         NGINX["Nginx\n:80"]
         BE["Rust Backend\nActix-web :8080"]
         SC["Node.js Sidecar\nExpress :3001"]
-        DB[("SQLite\nzap.db")]
-        DASH["Next.js Dashboard\n:3000"]
+        DB[("PostgreSQL 16")]
+        DASH["Next.js Dashboard\n(admin + customer portal)\n:3000"]
     end
 
     subgraph Providers["Payment Providers"]
@@ -205,7 +214,7 @@ flowchart TD
 
 1. Bracelet enters RF field → ST25R3911B asserts IRQ → firmware reads ISO 14443A UID
 2. Firmware POSTs `{"uid":"AABBCCDD"}` to `POST /tap` with device credentials
-3. Backend validates UID → looks up linked account + payment amount → checks 30-second dedup window
+3. Backend validates UID → looks up linked account + payment amount → checks the bracelet isn't frozen, the amount against the account's PIN threshold and daily limit, and the 30-second dedup window
 4. Backend writes `pending` transaction → calls sidecar `/payment/initiate`
 5. Sidecar calls Airtel or Mpamba API → returns `txn_id_ext` + status
 6. Backend updates transaction → returns 202 Accepted
@@ -248,7 +257,7 @@ flowchart TD
 |-----|------|-----------|------|
 | U1 | ESP32-C3 QFN32 | — | SoC: WiFi, SPI master, I2C master, GPIO |
 | U2 | ST25R3911B | SPI @ 6 MHz | NFC frontend — ISO 14443A card detection & UID read |
-| U3 | ATECC608A | I2C @ 400 kHz (0x60) | Secure element — cryptographic UID signing (roadmap) |
+| U3 | ATECC608A | I2C @ 400 kHz (0x60) | Secure element — wake + Config-zone read implemented; unique serial used as device identity. Cryptographic signing is roadmap |
 | U4 | DRV2605L | I2C @ 400 kHz (0x5A) | Haptic driver — LRA/ERM actuator |
 | U5 | MCP73831 | — | LiPo charge controller (50 mA via 20 kΩ PROG) |
 | U6 | AP2112K-3.3 | — | 600 mA LDO: VBAT → VCC_3V3 |
@@ -484,10 +493,10 @@ docker compose up --build
 #   zap-backend → :8080 (internal)
 #   node-sidecar → :3001 (internal)
 #   dashboard   → :3000 (internal)
-#   postgres    → :5432 (available for future migration)
+#   postgres    → :5432
 ```
 
-The backend currently uses **SQLite** (volume-mounted at `/app/data/zap.db`). The PostgreSQL service is present in the compose file and healthy-checked, but the backend does not connect to it until `DATABASE_URL` is changed to a `postgres://` URI.
+The backend connects to PostgreSQL via `sqlx::PgPool` and runs its migrations automatically on startup — there is no SQLite path in this codebase; `DATABASE_URL` must be a `postgres://` URI.
 
 ---
 
@@ -552,7 +561,7 @@ All endpoints return JSON. Amounts are in **tambala** (integer). 1 MWK = 100 tam
 | GET | `/health` | None | Returns `{"status":"ok"}` |
 | POST | `/tap` | `X-Device-ID` + `X-Device-Secret` | NFC tap — initiates payment |
 
-### Management (`/api/`)
+### Admin / maintainer (`/api/`)
 
 | Method | Path | Description |
 |--------|------|-------------|
@@ -564,6 +573,31 @@ All endpoints return JSON. Amounts are in **tambala** (integer). 1 MWK = 100 tam
 | DELETE | `/api/devices/:uid` | Deregister a bracelet |
 | GET | `/api/transactions` | List transactions (paginated) |
 | GET | `/api/transactions/:id` | Get single transaction |
+
+### Customer auth (`/api/auth/`)
+
+| Method | Path | Description |
+|--------|------|-------------|
+| POST | `/api/auth/signup` | Create an account with phone + PIN, returns a 30-day session token |
+| POST | `/api/auth/login` | Verify phone + PIN, returns a session token |
+| POST | `/api/auth/logout` | Invalidate the presented session token |
+
+### Customer self-service (`/api/me/`, session bearer token required)
+
+| Method | Path | Description |
+|--------|------|-------------|
+| GET | `/api/me` | Current account profile |
+| PATCH | `/api/me` | Update phone / provider |
+| PATCH | `/api/me/limits` | Set daily spending cap and/or PIN-required threshold |
+| POST | `/api/me/pin` | Change PIN (verifies the current one first) |
+| GET | `/api/me/devices` | List bracelets owned by this account |
+| POST | `/api/me/devices` | Claim/register a bracelet |
+| PATCH | `/api/me/devices/:uid` | Rename, set tap amount, or freeze/unfreeze a bracelet |
+| DELETE | `/api/me/devices/:uid` | Deregister an owned bracelet |
+| GET | `/api/me/transactions` | This account's recent transactions |
+| POST | `/api/me/wifi` | Buy/extend an Afrimax WiFi session |
+
+A tap (`POST /tap`) is rejected outright (no provider call made) if the bracelet is frozen, and requires the account's PIN if the amount exceeds `pin_threshold_tambala` or would exceed `daily_limit_tambala` for the day.
 
 ### Sidecar (internal, called by backend only)
 
@@ -580,18 +614,25 @@ All endpoints return JSON. Amounts are in **tambala** (integer). 1 MWK = 100 tam
 PostgreSQL 16 (auto-migrated by the backend on startup via sqlx).
 
 ```sql
--- Mobile money accounts
+-- Mobile money accounts (pin_hash: SHA-256 of the customer's PIN;
+-- daily_limit_tambala / pin_threshold_tambala: NULL = no cap/never required)
 accounts (id TEXT PK, phone TEXT UNIQUE, provider TEXT CHECK('airtel','mpamba'),
+          pin_hash TEXT, daily_limit_tambala BIGINT, pin_threshold_tambala BIGINT,
           created_at TIMESTAMPTZ DEFAULT NOW())
 
--- NFC bracelets
+-- NFC bracelets (frozen: lost/stolen — rejects taps with 403, no provider call)
 devices  (uid TEXT PK, account_id TEXT → accounts, label TEXT,
-          amount_tambala BIGINT, registered_at TIMESTAMPTZ DEFAULT NOW())
+          amount_tambala BIGINT, frozen BOOLEAN DEFAULT FALSE,
+          registered_at TIMESTAMPTZ DEFAULT NOW())
 
 -- Readers (ESP32-C3 modules authenticating to /tap via ATECC608A serial)
 readers  (id TEXT PK DEFAULT gen_random_uuid()::text,
           device_id TEXT UNIQUE, secret_hash TEXT,
           created_at TIMESTAMPTZ DEFAULT NOW())
+
+-- Customer portal sessions (bearer tokens, 30-day expiry)
+sessions (token TEXT PK, account_id TEXT → accounts,
+          created_at TIMESTAMPTZ DEFAULT NOW(), expires_at TIMESTAMPTZ)
 
 -- Payment records (all amounts in tambala — BIGINT, never float)
 transactions (
@@ -649,3 +690,14 @@ psql "$DATABASE_URL" -f backend/seed_demo.sql
   - `GET /health`, `POST /tap`, `/**/api/**` → `zap-backend:8080`
   - Everything else → `dashboard:3000`
 - **TLS:** not configured; add a Certbot/Let's Encrypt sidecar or terminate at a load balancer upstream
+
+---
+
+## Known Issues
+
+Stated plainly, in one place, rather than only scattered through the sections above:
+
+- **PCB routing is incomplete.** `hardware/ZapBracelet.kicad_pcb` has components placed but is not fully routed — DRC currently reports unrouted connections, including the NFC antenna differential pair. `make fab` is gated to emit `.DRAFT`-suffixed manufacturing output until DRC is clean; see `hardware/ORDERING.md`.
+- **ATECC608A cryptographic signing is not implemented.** The I2C wake sequence and Config-zone read (with CRC16 validation) work and are used to derive a stable per-device identity from the chip's real unique serial — but there is no signing/attestation yet, so a reader's claimed identity is not cryptographically provable.
+- **No firmware OTA.** Every field update requires a physical USB reflash.
+- **Dependency vulnerabilities are unaddressed.** `npm audit` currently reports vulnerabilities in both `adapters/` (including high/critical) and `dashboard/` — run `npm audit` in each before any production deployment and update or patch as needed.
